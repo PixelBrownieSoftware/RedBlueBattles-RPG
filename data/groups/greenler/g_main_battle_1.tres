@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=16 format=3 uid="uid://dwuivec0bu3ha"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://dwuivec0bu3ha"]
 
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_uewae"]
 [ext_resource type="Resource" uid="uid://dml8a01r6lspa" path="res://data/characters/Enemies/looney.tres" id="1_vfrcw"]
@@ -13,27 +13,19 @@
 [sub_resource type="Resource" id="Resource_8asq2"]
 script = ExtResource("2_gmd2k")
 character = ExtResource("1_vfrcw")
-skills = Array[ExtResource("4_nuidf")]([])
-min_level = 1
-max_level = 1
-inclusion_flag_requirements = Array[ExtResource("7_d8mu4")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_aosn0"]
 script = ExtResource("7_d8mu4")
 name = "blueler_unlocked"
-flag = false
 
 [sub_resource type="Resource" id="Resource_wancf"]
 script = ExtResource("7_r7erx")
 character = ExtResource("6_7sm04")
-level = 1
 flag_req = SubResource("Resource_aosn0")
 
 [sub_resource type="Resource" id="Resource_fmedm"]
 script = ExtResource("7_d8mu4")
 name = "blueler_unlocked"
-flag = false
 
 [sub_resource type="Resource" id="Resource_egife"]
 script = ExtResource("7_d8mu4")

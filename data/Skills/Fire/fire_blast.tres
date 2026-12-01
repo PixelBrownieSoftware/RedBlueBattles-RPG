@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=10 format=3 uid="uid://bouqpmerlatxl"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://bouqpmerlatxl"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_tuudj"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_5htff"]
@@ -10,14 +10,10 @@
 [sub_resource type="Resource" id="Resource_gtp4o"]
 script = ExtResource("2_gr43k")
 skill_animation = 4
-time_amount = -1.0
 animation_name = "fire_fx"
 
 [sub_resource type="Resource" id="Resource_axopw"]
 script = ExtResource("2_gr43k")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_d3vo2"]
 script = ExtResource("3_7in1t")
@@ -26,21 +22,12 @@ vitality = 4
 magic_pow = 7
 dexterity = 0
 agility = 0
-luck = 1
 
 [resource]
 script = ExtResource("3_nxv31")
 name = "Fire blast"
-learnable = true
-can_select_inactive = false
 power = 18
 stamina_cost = 6
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_d3vo2")
-skill_scope = 1
 skill_element = ExtResource("2_lnlsl")
 skill_animation = Array[ExtResource("2_gr43k")]([SubResource("Resource_gtp4o"), SubResource("Resource_axopw")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_5htff")]([])
-effects_to_add = Array[ExtResource("1_tuudj")]([])

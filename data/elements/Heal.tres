@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="element" load_steps=7 format=3 uid="uid://ddgvaj1mvfkan"]
+[gd_resource type="Resource" script_class="element" format=3 uid="uid://ddgvaj1mvfkan"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_2pe1c"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_v8n3x"]
@@ -8,8 +8,6 @@
 
 [sub_resource type="Resource" id="Resource_xgpjh"]
 script = ExtResource("4_k5q27")
-health_min = 1
-health_max = 1
 strength = 0.0
 vitality = 0.25
 magic_pow = 0.75
@@ -23,6 +21,4 @@ name = "Heal"
 stats = SubResource("Resource_xgpjh")
 icon = ExtResource("3_v8n3x")
 colour = Color(0.101563, 1, 0, 1)
-effects_to_remove = Array[ExtResource("2_v8n3x")]([])
-effects_to_add = Array[ExtResource("1_2pe1c")]([])
 metadata/_custom_type_script = "uid://d1arxadnd8gs7"

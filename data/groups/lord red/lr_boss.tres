@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=21 format=3 uid="uid://ck8pds420p0t0"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://ck8pds420p0t0"]
 
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_flh4k"]
 [ext_resource type="Resource" uid="uid://d4d5i5yhsjaxb" path="res://data/characters/Bosses/lord_red.tres" id="1_lranj"]
@@ -14,44 +14,34 @@
 [sub_resource type="Resource" id="Resource_2rbxt"]
 script = ExtResource("2_ot5lq")
 character = ExtResource("1_lranj")
-skills = Array[ExtResource("4_yb3rp")]([])
 min_level = 25
 max_level = 25
-inclusion_flag_requirements = Array[ExtResource("8_2xwom")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_rtdko"]
 script = ExtResource("8_2xwom")
 name = "buckler_unlocked"
-flag = false
 
 [sub_resource type="Resource" id="Resource_dv5ip"]
 script = ExtResource("2_ot5lq")
 character = ExtResource("9_dvw6d")
-skills = Array[ExtResource("4_yb3rp")]([])
 min_level = 23
 max_level = 23
 inclusion_flag_requirements = Array[ExtResource("8_2xwom")]([SubResource("Resource_rtdko")])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_cxm1p"]
 script = ExtResource("8_2xwom")
 name = "greendori_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_dmvyj"]
 script = ExtResource("2_ot5lq")
 character = ExtResource("10_voqlb")
-skills = Array[ExtResource("4_yb3rp")]([])
 min_level = 23
 max_level = 23
 inclusion_flag_requirements = Array[ExtResource("8_2xwom")]([SubResource("Resource_cxm1p")])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_kngdt"]
 script = ExtResource("8_2xwom")
 name = "lord_red_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_b3xev"]
 script = ExtResource("7_o6q85")
@@ -65,7 +55,6 @@ flag = true
 [sub_resource type="Resource" id="Resource_bxx11"]
 script = ExtResource("8_2xwom")
 name = "lord_red_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_7w5ij"]
 script = ExtResource("9_xy2tp")

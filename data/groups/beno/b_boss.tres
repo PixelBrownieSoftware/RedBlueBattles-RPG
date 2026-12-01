@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=24 format=3 uid="uid://mv0dwrjyce2a"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://mv0dwrjyce2a"]
 
 [ext_resource type="Resource" uid="uid://1hhl1ce3yyl6" path="res://data/characters/Bosses/beno.tres" id="1_d2q1l"]
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_vn0yf"]
@@ -22,8 +22,6 @@ character = ExtResource("1_d2q1l")
 skills = Array[ExtResource("4_gm7ug")]([ExtResource("4_5qlni"), ExtResource("5_8kgku")])
 min_level = 15
 max_level = 15
-inclusion_flag_requirements = Array[ExtResource("12_34ttg")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_sa3n7"]
 script = ExtResource("2_tt5g3")
@@ -31,8 +29,6 @@ character = ExtResource("6_61bkv")
 skills = Array[ExtResource("4_gm7ug")]([ExtResource("7_frfw5"), ExtResource("12_pgjhd")])
 min_level = 12
 max_level = 12
-inclusion_flag_requirements = Array[ExtResource("12_34ttg")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_wmvn0"]
 script = ExtResource("2_tt5g3")
@@ -40,13 +36,10 @@ character = ExtResource("6_61bkv")
 skills = Array[ExtResource("4_gm7ug")]([ExtResource("8_vhby1"), ExtResource("9_a25tu"), ExtResource("12_pgjhd")])
 min_level = 12
 max_level = 12
-inclusion_flag_requirements = Array[ExtResource("12_34ttg")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_ocdq1"]
 script = ExtResource("12_34ttg")
 name = "beno_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_tfxkb"]
 script = ExtResource("11_ofga1")
@@ -60,7 +53,6 @@ flag = true
 [sub_resource type="Resource" id="Resource_i2fuj"]
 script = ExtResource("12_34ttg")
 name = "beno_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_ff5tw"]
 script = ExtResource("13_1pyci")

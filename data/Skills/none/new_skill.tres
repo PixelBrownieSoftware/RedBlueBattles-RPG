@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://dflrlwtbfdfww"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://dflrlwtbfdfww"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_ycjd3"]
 [ext_resource type="Resource" uid="uid://bmsm8u58qrkv3" path="res://data/status_effects/physical_resistance.tres" id="2_duqry"]
@@ -11,13 +11,9 @@
 [sub_resource type="Resource" id="Resource_qahoh"]
 script = ExtResource("1_ycjd3")
 status = ExtResource("2_duqry")
-chance = 1.0
 
 [sub_resource type="Resource" id="Resource_5t3dh"]
 script = ExtResource("4_bihea")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_o2bv2"]
 script = ExtResource("6_v86x1")
@@ -31,16 +27,8 @@ luck = 0
 [resource]
 script = ExtResource("4_wkndl")
 name = "Physical shield"
-learnable = true
-can_select_inactive = false
-power = 0
 stamina_cost = 4
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_o2bv2")
 skill_scope = 0
-skill_element = ExtResource("5_wkndl")
 skill_animation = Array[ExtResource("4_bihea")]([SubResource("Resource_5t3dh")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_qahoh")]([])
 effects_to_add = Array[ExtResource("1_ycjd3")]([SubResource("Resource_qahoh")])

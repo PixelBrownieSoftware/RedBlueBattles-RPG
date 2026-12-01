@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=12 format=3 uid="uid://c8qy2a5takbyp"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://c8qy2a5takbyp"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_0ulce"]
 [ext_resource type="Resource" uid="uid://baoj1lhme3etp" path="res://data/status_effects/blindness.tres" id="2_a2uy0"]
@@ -11,42 +11,29 @@
 [sub_resource type="Resource" id="Resource_8xvnk"]
 script = ExtResource("1_0ulce")
 status = ExtResource("2_a2uy0")
-chance = 1.0
 
 [sub_resource type="Resource" id="Resource_17far"]
 script = ExtResource("4_rvbpa")
 skill_animation = 4
-time_amount = -1.0
 animation_name = "ice_fx"
 
 [sub_resource type="Resource" id="Resource_3tb30"]
 script = ExtResource("4_rvbpa")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_onbap"]
 script = ExtResource("6_08vcp")
 strength = 3
 vitality = 2
 magic_pow = 5
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_8xvnk")
 name = "Frost breath"
-learnable = true
-can_select_inactive = false
 power = 2
 stamina_cost = 6
 repeat_min = 3
 repeat_max = 7
 stat_requirement = SubResource("Resource_onbap")
-skill_scope = 1
 skill_element = ExtResource("5_x2o5h")
 skill_animation = Array[ExtResource("4_rvbpa")]([SubResource("Resource_17far"), SubResource("Resource_3tb30")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_a2uy0")]([])
 effects_to_add = Array[ExtResource("1_0ulce")]([SubResource("Resource_8xvnk")])

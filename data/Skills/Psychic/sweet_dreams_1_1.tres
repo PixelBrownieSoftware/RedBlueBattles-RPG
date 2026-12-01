@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://ccvqwy5iklcp"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://ccvqwy5iklcp"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_mtvr3"]
 [ext_resource type="Resource" uid="uid://dttvaj5cg8ujv" path="res://data/status_effects/sleepy.tres" id="2_s0hkc"]
@@ -12,30 +12,18 @@
 [sub_resource type="Resource" id="Resource_iwu2m"]
 script = ExtResource("1_mtvr3")
 status = ExtResource("2_s0hkc")
-chance = 1.0
 
 [sub_resource type="Resource" id="Resource_bv7ub"]
 script = ExtResource("8_6s18b")
-strength = 1
-vitality = 1
 magic_pow = 7
-dexterity = 1
-agility = 1
 luck = 4
 
 [resource]
 script = ExtResource("5_d3r68")
 name = "Sweet dreams"
-learnable = true
-can_select_inactive = false
 power = 5
 stamina_cost = 5
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_bv7ub")
-skill_scope = 1
 skill_element = ExtResource("7_ryu1c")
-skill_animation = Array[ExtResource("6_uncd8")]([])
-usable_by_anyone = false
 effects_to_remove = Array[ExtResource("3_6v4n4")]([ExtResource("4_2rooj")])
 effects_to_add = Array[ExtResource("1_mtvr3")]([SubResource("Resource_iwu2m")])

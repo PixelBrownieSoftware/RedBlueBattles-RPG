@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=14 format=3 uid="uid://cbr646u1ptkfx"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://cbr646u1ptkfx"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_a83ai"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_c3jdb"]
@@ -15,26 +15,13 @@
 
 [sub_resource type="Resource" id="Resource_4n66u"]
 script = ExtResource("12_e6w1g")
-strength = 1
-vitality = 1
 magic_pow = 8
-dexterity = 1
-agility = 1
 luck = 6
 
 [resource]
 script = ExtResource("9_253jq")
 name = "Shield Killer"
-learnable = true
-can_select_inactive = false
-power = 0
 stamina_cost = 6
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_4n66u")
-skill_scope = 1
 skill_element = ExtResource("11_88m8p")
-skill_animation = Array[ExtResource("10_e45qy")]([])
-usable_by_anyone = false
 effects_to_remove = Array[ExtResource("2_c3jdb")]([ExtResource("3_00cj3"), ExtResource("4_buoex"), ExtResource("5_hji4m"), ExtResource("6_eb33g"), ExtResource("7_cnda6"), ExtResource("8_eelq7")])
-effects_to_add = Array[ExtResource("1_a83ai")]([])

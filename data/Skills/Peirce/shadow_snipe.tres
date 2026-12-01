@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=13 format=3 uid="uid://dn51uarfcbmjd"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://dn51uarfcbmjd"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_qsxx0"]
 [ext_resource type="Resource" uid="uid://baoj1lhme3etp" path="res://data/status_effects/blindness.tres" id="2_2l8yu"]
@@ -21,32 +21,18 @@ chance = 0.3
 
 [sub_resource type="Resource" id="Resource_oxyyn"]
 script = ExtResource("4_hpi11")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_5b6y3"]
 script = ExtResource("6_4gn6o")
-strength = 1
-vitality = 1
-magic_pow = 1
 dexterity = 12
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("5_7fv7g")
 name = "Shadow Snipe"
 learnable = false
-can_select_inactive = false
 power = 12
 stamina_cost = 8
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_5b6y3")
-skill_scope = 1
 skill_element = ExtResource("5_4xckx")
 skill_animation = Array[ExtResource("4_hpi11")]([SubResource("Resource_oxyyn")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("4_2l8yu")]([])
 effects_to_add = Array[ExtResource("1_qsxx0")]([SubResource("Resource_8xypu"), SubResource("Resource_6vpwm")])

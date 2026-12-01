@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=7 format=3 uid="uid://cwya20a1lol40"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://cwya20a1lol40"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_g25d1"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_vtyd1"]
@@ -13,7 +13,6 @@ affinity = -1.0
 [sub_resource type="Resource" id="Resource_vpose"]
 script = ExtResource("3_v14hb")
 strength = 0
-vitality = 1
 magic_pow = 0
 dexterity = 0
 agility = 0
@@ -23,11 +22,7 @@ luck = 0
 script = ExtResource("1_g25d1")
 name = "Psychic resistance"
 turn_duration = 2
-effects_to_remove = Array[ExtResource("1_g25d1")]([])
 elemental_affinity_change = Array[ExtResource("2_vtyd1")]([SubResource("Resource_v14hb")])
 stat_changes = SubResource("Resource_vpose")
 icon = ExtResource("3_vtyd1")
 round_start = true
-after_action = false
-turn_start = false
-contribute_multipler = false

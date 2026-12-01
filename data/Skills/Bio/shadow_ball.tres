@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=10 format=3 uid="uid://5xy2ge6rh0qf"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://5xy2ge6rh0qf"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_hs45a"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_7frcq"]
@@ -10,37 +10,21 @@
 [sub_resource type="Resource" id="Resource_gry1s"]
 script = ExtResource("2_awu57")
 skill_animation = 4
-time_amount = -1.0
 animation_name = "shadow_ball_fx"
 
 [sub_resource type="Resource" id="Resource_xm35o"]
 script = ExtResource("2_awu57")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_ko6d5"]
 script = ExtResource("3_qtcjm")
-strength = 1
 vitality = 5
 magic_pow = 7
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("3_7frcq")
 name = "Shadow ball"
-learnable = true
-can_select_inactive = false
 power = 8
 stamina_cost = 7
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_ko6d5")
-skill_scope = 1
 skill_element = ExtResource("3_jmn8d")
 skill_animation = Array[ExtResource("2_awu57")]([SubResource("Resource_gry1s"), SubResource("Resource_xm35o")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_7frcq")]([])
-effects_to_add = Array[ExtResource("1_hs45a")]([])

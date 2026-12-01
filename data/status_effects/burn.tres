@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_damage" load_steps=9 format=3 uid="uid://dbr8umauuyg2h"]
+[gd_resource type="Resource" script_class="status_damage" format=3 uid="uid://dbr8umauuyg2h"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_q0n4u"]
 [ext_resource type="Resource" uid="uid://dafhkmba7uni1" path="res://data/status_effects/flammable.tres" id="2_bl2mv"]
@@ -30,7 +30,5 @@ effects_to_remove = Array[ExtResource("1_q0n4u")]([ExtResource("2_bl2mv")])
 elemental_affinity_change = Array[ExtResource("3_dlwol")]([SubResource("Resource_y5j1y")])
 stat_changes = SubResource("Resource_5e86h")
 icon = ExtResource("4_q0n4u")
-round_start = false
 after_action = true
-turn_start = false
 contribute_multipler = true

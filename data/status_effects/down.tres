@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=7 format=3 uid="uid://brwcqw4l2qpkq"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://brwcqw4l2qpkq"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_ct0sr"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_kttb3"]
@@ -23,11 +23,8 @@ luck = 0
 script = ExtResource("1_ct0sr")
 name = "Down"
 turn_duration = 1
-effects_to_remove = Array[ExtResource("1_ct0sr")]([])
 elemental_affinity_change = Array[ExtResource("2_kttb3")]([SubResource("Resource_v0wcw")])
 stat_changes = SubResource("Resource_81kem")
 icon = ExtResource("3_42xsy")
 round_start = true
-after_action = false
-turn_start = false
 contribute_multipler = true

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_character_base" load_steps=20 format=3 uid="uid://d4d5i5yhsjaxb"]
+[gd_resource type="Resource" script_class="battle_character_base" format=3 uid="uid://d4d5i5yhsjaxb"]
 
 [ext_resource type="Resource" uid="uid://coeopvywj2svk" path="res://data/elements/Fire.tres" id="1_bhovt"]
 [ext_resource type="Script" uid="uid://dom1b5kvbpvi2" path="res://src/battle_character_base.gd" id="1_ms8r3"]
@@ -40,7 +40,6 @@ health_min = 5
 health_max = 6
 strength = 0.4
 vitality = 0.2
-magic_pow = 0.5
 dexterity = 0.2
 agility = 0.3
 luck = 0.1
@@ -52,26 +51,19 @@ vitality = 5
 magic_pow = 4
 dexterity = 2
 agility = 2
-luck = 1
 
 [resource]
 script = ExtResource("1_ms8r3")
 name = "Lord Red"
 health = 382
 stamina = 10
-stamina_increase_levels = Array[int]([])
 base_exp_score = 140
 base_exp_to_NL = 2100
-exp_req_multipler = 1.2
 stats = SubResource("Resource_mrwpr")
 stat_increase = SubResource("Resource_uo6mr")
 skills = Array[ExtResource("8_30b1y")]([ExtResource("8_2em31"), ExtResource("9_30b1y"), ExtResource("10_7jgxd")])
-override_default_behaviours = false
-chara_behaviour = Array[ExtResource("3_y8jwm")]([])
-chara_behaviour_n = Array[ExtResource("3_30b1y")]([])
 elemental_affinities = Array[ExtResource("2_duwrj")]([SubResource("Resource_2lfqv"), SubResource("Resource_2em31")])
 elemental_potential = Array[ExtResource("4_sdopj")]([SubResource("Resource_30b1y"), SubResource("Resource_7jgxd")])
 character_colour = Color(0.8, 0.101961, 0.101961, 1)
 animation_player_loc = "sprite_lord_red"
-click_circle_radius = 20.0
 turns = 3

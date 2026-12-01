@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=9 format=3 uid="uid://bmsm8u58qrkv3"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://bmsm8u58qrkv3"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_dpou5"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_jxk45"]
@@ -33,11 +33,7 @@ luck = 0
 script = ExtResource("1_dpou5")
 name = "Physical resistance"
 turn_duration = 2
-effects_to_remove = Array[ExtResource("1_dpou5")]([])
 elemental_affinity_change = Array[ExtResource("2_jxk45")]([SubResource("Resource_1h5fp"), SubResource("Resource_am50p"), SubResource("Resource_gvskr")])
 stat_changes = SubResource("Resource_e6kfq")
 icon = ExtResource("3_e6kfq")
 round_start = true
-after_action = false
-turn_start = false
-contribute_multipler = false

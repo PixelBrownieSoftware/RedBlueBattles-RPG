@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_character_base" load_steps=26 format=3 uid="uid://phgfeevhx66u"]
+[gd_resource type="Resource" script_class="battle_character_base" format=3 uid="uid://phgfeevhx66u"]
 
 [ext_resource type="Script" uid="uid://bukaddx1o34t1" path="res://src/scripts/behaviour/battle_chara_behaviour.gd" id="1_2a8wh"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_ocmf6"]
@@ -70,7 +70,6 @@ vitality = 4
 magic_pow = 4
 dexterity = 3
 agility = 2
-luck = 1
 
 [resource]
 script = ExtResource("4_dyaat")
@@ -78,18 +77,12 @@ name = "Blueler"
 health = 155
 stamina = 6
 stamina_increase_levels = Array[int]([6, 10, 14])
-base_exp_score = 50
 base_exp_to_NL = 365
 exp_req_multipler = 1.1
 stats = SubResource("Resource_1lb28")
 stat_increase = SubResource("Resource_arxix")
 skills = Array[ExtResource("12_3tukf")]([ExtResource("11_1lb28"), ExtResource("12_nl6ak"), ExtResource("13_3tukf")])
-override_default_behaviours = false
-chara_behaviour = Array[ExtResource("1_2a8wh")]([])
-chara_behaviour_n = Array[ExtResource("4_yqlfx")]([])
 elemental_affinities = Array[ExtResource("2_ocmf6")]([SubResource("Resource_3tukf"), SubResource("Resource_yqlfx")])
 elemental_potential = Array[ExtResource("3_ylisd")]([SubResource("Resource_rklse"), SubResource("Resource_0725y"), SubResource("Resource_00qaf"), SubResource("Resource_1soln"), SubResource("Resource_3jbbi")])
 character_colour = Color(0.245911, 0.520267, 0.986298, 1)
 animation_player_loc = "sprite_blueler"
-click_circle_radius = 20.0
-turns = 1

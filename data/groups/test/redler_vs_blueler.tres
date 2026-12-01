@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="present_group_data" load_steps=10 format=3 uid="uid://jvq0jwm4s57a"]
+[gd_resource type="Resource" script_class="present_group_data" format=3 uid="uid://jvq0jwm4s57a"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_bhwrf"]
 [ext_resource type="Resource" uid="uid://phgfeevhx66u" path="res://data/characters/Bosses/blueler_boss.tres" id="2_2xs2q"]
@@ -11,23 +11,16 @@
 [sub_resource type="Resource" id="Resource_3x7e0"]
 script = ExtResource("1_bhwrf")
 character = ExtResource("2_2xs2q")
-skills = Array[ExtResource("4_qbyxd")]([])
 min_level = 20
 max_level = 20
-inclusion_flag_requirements = Array[ExtResource("3_dl4dc")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_p00m6"]
 script = ExtResource("1_bhwrf")
 character = ExtResource("8_tly4r")
-skills = Array[ExtResource("4_qbyxd")]([])
 min_level = 20
 max_level = 21
-inclusion_flag_requirements = Array[ExtResource("3_dl4dc")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("11_40nh3")
 preset_members = Array[ExtResource("1_bhwrf")]([SubResource("Resource_p00m6")])
 opponents = Array[ExtResource("1_bhwrf")]([SubResource("Resource_3x7e0")])
-rewards = Array[ExtResource("2_yvj1u")]([])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="skill_heal" load_steps=9 format=3 uid="uid://hj3uqihib8ru"]
+[gd_resource type="Resource" script_class="skill_heal" format=3 uid="uid://hj3uqihib8ru"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_h6trk"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_3jgjs"]
@@ -9,32 +9,18 @@
 
 [sub_resource type="Resource" id="Resource_3bier"]
 script = ExtResource("4_mnub4")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_a3o2q"]
 script = ExtResource("6_oic53")
-strength = 1
-vitality = 1
 magic_pow = 6
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("3_3bier")
 name = "Cure wound"
-learnable = true
 can_select_inactive = true
 power = 3
 stamina_cost = 5
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_a3o2q")
 skill_scope = 0
 skill_element = ExtResource("5_custd")
 skill_animation = Array[ExtResource("4_mnub4")]([SubResource("Resource_3bier")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_3jgjs")]([])
-effects_to_add = Array[ExtResource("1_h6trk")]([])

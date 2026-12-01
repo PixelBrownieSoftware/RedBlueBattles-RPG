@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="element" load_steps=10 format=3 uid="uid://coeopvywj2svk"]
+[gd_resource type="Resource" script_class="element" format=3 uid="uid://coeopvywj2svk"]
 
 [ext_resource type="Script" uid="uid://d1arxadnd8gs7" path="res://src/scripts/rpg_element.gd" id="1_dc5go"]
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_pdioo"]

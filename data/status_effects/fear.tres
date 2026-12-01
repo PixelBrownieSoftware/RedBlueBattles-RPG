@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=10 format=3 uid="uid://tves5bwqkwdx"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://tves5bwqkwdx"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_25nnd"]
 [ext_resource type="Resource" uid="uid://d337xaf1p2n4w" path="res://data/status_effects/smirk.tres" id="2_mrtep"]
@@ -34,7 +34,5 @@ effects_to_remove = Array[ExtResource("1_25nnd")]([ExtResource("2_mrtep"), ExtRe
 elemental_affinity_change = Array[ExtResource("4_kvxjc")]([SubResource("Resource_pyclm"), SubResource("Resource_1ron5")])
 stat_changes = SubResource("Resource_rt5ws")
 icon = ExtResource("5_25nnd")
-round_start = false
 after_action = true
-turn_start = false
 contribute_multipler = true

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="skill_summon" load_steps=18 format=3 uid="uid://dyiou0dj1r63h"]
+[gd_resource type="Resource" script_class="skill_summon" format=3 uid="uid://dyiou0dj1r63h"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_j0k3u"]
 [ext_resource type="Resource" uid="uid://cgrs5l53n7sfw" path="res://data/characters/Enemies/skar.tres" id="2_ce4pg"]
@@ -20,7 +20,6 @@ character = ExtResource("2_ce4pg")
 skills = Array[ExtResource("4_b17k7")]([ExtResource("5_jc6kl")])
 min_level = 8
 max_level = 8
-inclusion_flag_requirements = Array[ExtResource("3_nmiat")]([])
 perma_death = true
 
 [sub_resource type="Resource" id="Resource_b5agy"]
@@ -29,39 +28,20 @@ character = ExtResource("5_r0v8d")
 skills = Array[ExtResource("4_b17k7")]([ExtResource("7_13ygs")])
 min_level = 8
 max_level = 8
-inclusion_flag_requirements = Array[ExtResource("3_nmiat")]([])
 perma_death = true
 
 [sub_resource type="Resource" id="Resource_8hq48"]
 script = ExtResource("5_0r3io")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_dnv46"]
 script = ExtResource("7_seulb")
-strength = 1
-vitality = 1
-magic_pow = 1
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_to7el")
 characters_to_summon = Array[ExtResource("1_j0k3u")]([SubResource("Resource_3uicd"), SubResource("Resource_b5agy")])
-amount = 0
 name = "Call ally"
 learnable = false
-can_select_inactive = false
-power = 0
 stamina_cost = 2
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_dnv46")
 skill_scope = -1
-skill_element = ExtResource("6_w2xty")
 skill_animation = Array[ExtResource("5_0r3io")]([SubResource("Resource_8hq48")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("9_tpeaj")]([])
-effects_to_add = Array[ExtResource("2_lejpd")]([])

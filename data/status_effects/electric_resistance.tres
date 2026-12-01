@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=8 format=3 uid="uid://dwdbfstswl5n7"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://dwdbfstswl5n7"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_aax1y"]
 [ext_resource type="Resource" uid="uid://wispo6h3laxy" path="res://data/status_effects/stun.tres" id="2_i8jiu"]
@@ -14,7 +14,6 @@ affinity = -1.0
 [sub_resource type="Resource" id="Resource_8v47s"]
 script = ExtResource("5_54skh")
 strength = 0
-vitality = 1
 magic_pow = 0
 dexterity = 0
 agility = 0
@@ -29,6 +28,3 @@ elemental_affinity_change = Array[ExtResource("3_44b1a")]([SubResource("Resource
 stat_changes = SubResource("Resource_8v47s")
 icon = ExtResource("4_aax1y")
 round_start = true
-after_action = false
-turn_start = false
-contribute_multipler = false

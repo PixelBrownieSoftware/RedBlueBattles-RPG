@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=13 format=3 uid="uid://cpuu8b5ixkvla"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://cpuu8b5ixkvla"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_hdu6g"]
 [ext_resource type="Resource" uid="uid://bpamjdagrg4s" path="res://data/characters/Enemies/blackler.tres" id="2_61ogc"]
@@ -17,8 +17,6 @@ character = ExtResource("2_61ogc")
 skills = Array[ExtResource("4_bcnka")]([ExtResource("5_1qn3f"), ExtResource("6_2ggex")])
 min_level = 11
 max_level = 11
-inclusion_flag_requirements = Array[ExtResource("3_sat66")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_qggr8"]
 script = ExtResource("1_hdu6g")
@@ -26,10 +24,7 @@ character = ExtResource("6_fdyrc")
 skills = Array[ExtResource("4_bcnka")]([ExtResource("7_yxij6")])
 min_level = 11
 max_level = 11
-inclusion_flag_requirements = Array[ExtResource("3_sat66")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("9_y0tg8")
 opponents = Array[ExtResource("1_hdu6g")]([SubResource("Resource_vmgoi"), SubResource("Resource_qggr8")])
-rewards = Array[ExtResource("9_0e4tq")]([])

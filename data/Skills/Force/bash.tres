@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=10 format=3 uid="uid://dfyswlpvqjjts"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://dfyswlpvqjjts"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_edds1"]
 [ext_resource type="Script" uid="uid://hyhgegw22euj" path="res://src/rpg_skill_animation.gd" id="2_gux13"]
@@ -10,37 +10,19 @@
 [sub_resource type="Resource" id="Resource_qwplt"]
 script = ExtResource("2_gux13")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_1srld"]
 script = ExtResource("2_gux13")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_xukm0"]
 script = ExtResource("6_ofsmn")
-strength = 1
-vitality = 1
-magic_pow = 1
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("3_7hqfu")
 name = "Bash"
 learnable = false
-can_select_inactive = false
 power = 5
-stamina_cost = 0
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_xukm0")
-skill_scope = 1
 skill_element = ExtResource("2_qs8hq")
 skill_animation = Array[ExtResource("2_gux13")]([SubResource("Resource_qwplt"), SubResource("Resource_1srld")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_ofsmn")]([])
-effects_to_add = Array[ExtResource("1_edds1")]([])

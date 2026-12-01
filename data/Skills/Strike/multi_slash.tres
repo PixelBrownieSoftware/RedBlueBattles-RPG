@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=10 format=3 uid="uid://clj0qk5c7p8fs"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://clj0qk5c7p8fs"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_ot5y6"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_ewr6k"]
@@ -10,37 +10,23 @@
 [sub_resource type="Resource" id="Resource_l8emp"]
 script = ExtResource("2_ko05e")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_1dqhk"]
 script = ExtResource("2_ko05e")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_7v8i7"]
 script = ExtResource("4_y0oc7")
 strength = 4
-vitality = 1
-magic_pow = 1
-dexterity = 1
 agility = 2
-luck = 1
 
 [resource]
 script = ExtResource("3_3fju7")
 name = "Multi-slash"
-learnable = true
-can_select_inactive = false
 power = 4
 stamina_cost = 3
 repeat_min = 3
 repeat_max = 4
 stat_requirement = SubResource("Resource_7v8i7")
-skill_scope = 1
 skill_element = ExtResource("3_ajm45")
 skill_animation = Array[ExtResource("2_ko05e")]([SubResource("Resource_l8emp"), SubResource("Resource_1dqhk")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_ewr6k")]([])
-effects_to_add = Array[ExtResource("1_ot5y6")]([])

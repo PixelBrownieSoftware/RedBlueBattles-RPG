@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=13 format=3 uid="uid://dqjbrdfm4xf7c"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://dqjbrdfm4xf7c"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_c1jcq"]
 [ext_resource type="Resource" uid="uid://b3d4hvninv1y5" path="res://data/status_effects/bleed.tres" id="2_3ibv0"]
@@ -16,43 +16,29 @@ chance = 0.35
 [sub_resource type="Resource" id="Resource_y5nct"]
 script = ExtResource("2_xej48")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_4edy4"]
 script = ExtResource("2_xej48")
 skill_animation = 4
-time_amount = -1.0
 animation_name = "electric_fx"
 
 [sub_resource type="Resource" id="Resource_lp3ke"]
 script = ExtResource("2_xej48")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_p854o"]
 script = ExtResource("4_ehkfo")
 strength = 5
-vitality = 1
-magic_pow = 1
 dexterity = 5
 agility = 2
-luck = 1
 
 [resource]
 script = ExtResource("4_dt4xh")
 name = "Zeus spear"
 learnable = false
-can_select_inactive = false
 power = 8
 stamina_cost = 5
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_p854o")
-skill_scope = 1
 skill_element = ExtResource("3_7f2cl")
 skill_animation = Array[ExtResource("2_xej48")]([SubResource("Resource_y5nct"), SubResource("Resource_4edy4"), SubResource("Resource_lp3ke")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_3ibv0")]([])
 effects_to_add = Array[ExtResource("1_c1jcq")]([SubResource("Resource_d1lb3")])

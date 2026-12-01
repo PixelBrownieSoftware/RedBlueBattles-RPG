@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=18 format=3 uid="uid://cylk1tknykcp2"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://cylk1tknykcp2"]
 
 [ext_resource type="Resource" uid="uid://divek06ecodu1" path="res://data/characters/Playable/greendori.tres" id="1_8l14j"]
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_61l4l"]
@@ -14,25 +14,18 @@
 [sub_resource type="Resource" id="Resource_vofty"]
 script = ExtResource("2_qp8ax")
 character = ExtResource("3_xxtb6")
-skills = Array[ExtResource("4_xdu3k")]([])
 min_level = 12
 max_level = 12
-inclusion_flag_requirements = Array[ExtResource("7_51die")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_lt7y3"]
 script = ExtResource("2_qp8ax")
 character = ExtResource("4_4ckxk")
-skills = Array[ExtResource("4_xdu3k")]([])
 min_level = 12
 max_level = 12
-inclusion_flag_requirements = Array[ExtResource("7_51die")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_cdjmr"]
 script = ExtResource("7_51die")
 name = "greendori_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_iska5"]
 script = ExtResource("7_troax")
@@ -48,7 +41,6 @@ flag = true
 [sub_resource type="Resource" id="Resource_axy1g"]
 script = ExtResource("7_51die")
 name = "greendori_defeated"
-flag = false
 
 [sub_resource type="Resource" id="Resource_ip3lb"]
 script = ExtResource("8_o1k2t")

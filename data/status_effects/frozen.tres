@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=9 format=3 uid="uid://cimel63kfbwmx"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://cimel63kfbwmx"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_af13n"]
 [ext_resource type="Resource" uid="uid://boopskh5scdtx" path="res://data/status_effects/wet.tres" id="2_0eja0"]
@@ -14,7 +14,6 @@ affinity = 1.5
 [sub_resource type="Resource" id="Resource_42lvo"]
 script = ExtResource("3_fwosn")
 elementalName = "Fire"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_dyshw"]
 script = ExtResource("5_g4hce")
@@ -34,6 +33,4 @@ elemental_affinity_change = Array[ExtResource("3_fwosn")]([SubResource("Resource
 stat_changes = SubResource("Resource_dyshw")
 icon = ExtResource("4_af13n")
 round_start = true
-after_action = false
-turn_start = false
 contribute_multipler = true

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_effect" load_steps=10 format=3 uid="uid://boopskh5scdtx"]
+[gd_resource type="Resource" script_class="status_effect" format=3 uid="uid://boopskh5scdtx"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_424xh"]
 [ext_resource type="Resource" uid="uid://dbr8umauuyg2h" path="res://data/status_effects/burn.tres" id="2_hfrn2"]
@@ -9,7 +9,6 @@
 [sub_resource type="Resource" id="Resource_y56vc"]
 script = ExtResource("3_ecgyp")
 elementalName = "Electric"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_hugev"]
 script = ExtResource("3_ecgyp")
@@ -19,7 +18,6 @@ affinity = -0.5
 [sub_resource type="Resource" id="Resource_jade1"]
 script = ExtResource("3_ecgyp")
 elementalName = "Ice"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_f6tb1"]
 script = ExtResource("5_p8pae")
@@ -38,7 +36,5 @@ effects_to_remove = Array[ExtResource("1_424xh")]([ExtResource("2_hfrn2")])
 elemental_affinity_change = Array[ExtResource("3_ecgyp")]([SubResource("Resource_y56vc"), SubResource("Resource_hugev"), SubResource("Resource_jade1")])
 stat_changes = SubResource("Resource_f6tb1")
 icon = ExtResource("4_424xh")
-round_start = false
 after_action = true
-turn_start = false
 contribute_multipler = true

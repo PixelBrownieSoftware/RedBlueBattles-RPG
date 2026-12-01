@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=12 format=3 uid="uid://ds61k43jqhj3n"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://ds61k43jqhj3n"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_umyt1"]
 [ext_resource type="Resource" uid="uid://ddccocy0dls7i" path="res://data/characters/Enemies/kappy.tres" id="2_l74lq"]
@@ -16,8 +16,6 @@ character = ExtResource("2_l74lq")
 skills = Array[ExtResource("4_eyjrl")]([ExtResource("5_c0iho")])
 min_level = 10
 max_level = 10
-inclusion_flag_requirements = Array[ExtResource("3_n80k7")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_twp02"]
 script = ExtResource("1_umyt1")
@@ -25,10 +23,7 @@ character = ExtResource("5_prjam")
 skills = Array[ExtResource("4_eyjrl")]([ExtResource("6_0mc56")])
 min_level = 11
 max_level = 11
-inclusion_flag_requirements = Array[ExtResource("3_n80k7")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("3_mjmr5")
 opponents = Array[ExtResource("1_umyt1")]([SubResource("Resource_8b4d0"), SubResource("Resource_twp02")])
-rewards = Array[ExtResource("8_8b4d0")]([])

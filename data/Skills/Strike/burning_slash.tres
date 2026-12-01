@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://bjuovr1ld32gp"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://bjuovr1ld32gp"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_qu1fo"]
 [ext_resource type="Resource" uid="uid://dbr8umauuyg2h" path="res://data/status_effects/burn.tres" id="2_y65kx"]
@@ -15,32 +15,17 @@ chance = 0.68
 
 [sub_resource type="Resource" id="Resource_mls47"]
 script = ExtResource("4_da6vb")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_02h4y"]
 script = ExtResource("7_t5yqb")
 strength = 6
-vitality = 1
-magic_pow = 1
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_ql08h")
 name = "Burning slash"
-learnable = true
-can_select_inactive = false
 power = 7
 stamina_cost = 4
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_02h4y")
-skill_scope = 1
 skill_element = ExtResource("6_vltgv")
 skill_animation = Array[ExtResource("4_da6vb")]([SubResource("Resource_mls47")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_y65kx")]([])
 effects_to_add = Array[ExtResource("1_qu1fo")]([SubResource("Resource_6iui1")])

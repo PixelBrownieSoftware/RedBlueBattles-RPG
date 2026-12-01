@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://be8tncunea5yg"]
+
+[ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_otnat"]
+[ext_resource type="Script" uid="uid://cqrv8uqwa1xhg" path="res://src/scripts/battle_group_reward.gd" id="2_ptqm0"]
+[ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="3_2b1oc"]
+
+[resource]
+script = ExtResource("3_2b1oc")

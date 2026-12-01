@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=12 format=3 uid="uid://cagi0wvfpk54g"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://cagi0wvfpk54g"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_1hq3a"]
 [ext_resource type="Resource" uid="uid://bkcch0kv2s2fg" path="res://data/status_effects/poison.tres" id="2_e4h2o"]
@@ -16,37 +16,21 @@ chance = 0.7
 [sub_resource type="Resource" id="Resource_afgjf"]
 script = ExtResource("4_m8k5t")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_8oy3f"]
 script = ExtResource("4_m8k5t")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_4ro8j"]
 script = ExtResource("6_1v1um")
 strength = 8
-vitality = 1
-magic_pow = 1
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_frmhj")
 name = "Infectious bite"
-learnable = true
-can_select_inactive = false
 power = 12
 stamina_cost = 4
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_4ro8j")
-skill_scope = 1
 skill_element = ExtResource("5_tun6e")
 skill_animation = Array[ExtResource("4_m8k5t")]([SubResource("Resource_afgjf"), SubResource("Resource_8oy3f")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_e4h2o")]([])
 effects_to_add = Array[ExtResource("1_1hq3a")]([SubResource("Resource_2bjdr")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_character_base" load_steps=21 format=3 uid="uid://bpamjdagrg4s"]
+[gd_resource type="Resource" script_class="battle_character_base" format=3 uid="uid://bpamjdagrg4s"]
 
 [ext_resource type="Script" uid="uid://dom1b5kvbpvi2" path="res://src/battle_character_base.gd" id="1_quvnl"]
 [ext_resource type="Resource" uid="uid://dfyswlpvqjjts" path="res://data/Skills/Force/bash.tres" id="2_54a2p"]
@@ -57,7 +57,6 @@ vitality = 3
 magic_pow = 4
 dexterity = 2
 agility = 2
-luck = 1
 
 [resource]
 script = ExtResource("1_quvnl")
@@ -66,17 +65,10 @@ health = 35
 stamina = 6
 stamina_increase_levels = Array[int]([6, 10])
 base_exp_score = 240
-base_exp_to_NL = 50
-exp_req_multipler = 1.2
 stats = SubResource("Resource_vbqke")
 stat_increase = SubResource("Resource_8tgh7")
 skills = Array[ExtResource("7_q8oef")]([ExtResource("2_54a2p"), ExtResource("8_p11ln"), ExtResource("9_2wcs1")])
-override_default_behaviours = false
-chara_behaviour = Array[ExtResource("2_hp454")]([])
-chara_behaviour_n = Array[ExtResource("2_wucyp")]([])
 elemental_affinities = Array[ExtResource("2_rlc8q")]([SubResource("Resource_tuaft"), SubResource("Resource_3c4ae"), SubResource("Resource_ibkix")])
 elemental_potential = Array[ExtResource("3_4ixop")]([SubResource("Resource_jytey"), SubResource("Resource_21doo")])
 character_colour = Color(0.168627, 0.188235, 0.223529, 1)
 animation_player_loc = "sprite_blackler"
-click_circle_radius = 20.0
-turns = 1

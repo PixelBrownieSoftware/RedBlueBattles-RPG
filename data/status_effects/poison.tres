@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_damage" load_steps=7 format=3 uid="uid://bkcch0kv2s2fg"]
+[gd_resource type="Resource" script_class="status_damage" format=3 uid="uid://bkcch0kv2s2fg"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_xuped"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_376pu"]
@@ -20,11 +20,7 @@ script = ExtResource("4_r83wl")
 damage = 3
 name = "Poison"
 turn_duration = 4
-effects_to_remove = Array[ExtResource("1_xuped")]([])
-elemental_affinity_change = Array[ExtResource("2_376pu")]([])
 stat_changes = SubResource("Resource_ctlhf")
 icon = ExtResource("3_ctlhf")
-round_start = false
-after_action = false
 turn_start = true
 contribute_multipler = true

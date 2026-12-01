@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=22 format=3 uid="uid://dxcyusg00opvd"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://dxcyusg00opvd"]
 
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_edqap"]
 [ext_resource type="Resource" uid="uid://dn8iqklx4h2v7" path="res://data/characters/Enemies/trunko.tres" id="1_xv827"]
@@ -24,8 +24,6 @@ character = ExtResource("1_xv827")
 skills = Array[ExtResource("4_rpgnt")]([ExtResource("4_hedxc")])
 min_level = 20
 max_level = 25
-inclusion_flag_requirements = Array[ExtResource("3_1gepa")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_4e182"]
 script = ExtResource("2_uiya5")
@@ -33,8 +31,6 @@ character = ExtResource("3_6ixe2")
 skills = Array[ExtResource("4_rpgnt")]([ExtResource("6_brou4"), ExtResource("7_vvc2n")])
 min_level = 20
 max_level = 25
-inclusion_flag_requirements = Array[ExtResource("3_1gepa")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_ik5r1"]
 script = ExtResource("2_uiya5")
@@ -42,8 +38,6 @@ character = ExtResource("4_ys2ab")
 skills = Array[ExtResource("4_rpgnt")]([ExtResource("9_lvsdu"), ExtResource("10_cwwtu")])
 min_level = 20
 max_level = 25
-inclusion_flag_requirements = Array[ExtResource("3_1gepa")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_8cjgq"]
 script = ExtResource("2_uiya5")
@@ -51,10 +45,7 @@ character = ExtResource("5_xbbp0")
 skills = Array[ExtResource("4_rpgnt")]([ExtResource("12_pssnp"), ExtResource("13_r51fc"), ExtResource("14_ttn16")])
 min_level = 20
 max_level = 25
-inclusion_flag_requirements = Array[ExtResource("3_1gepa")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("1_edqap")
 opponents = Array[ExtResource("2_uiya5")]([SubResource("Resource_xyyck"), SubResource("Resource_4e182"), SubResource("Resource_ik5r1"), SubResource("Resource_8cjgq")])
-rewards = Array[ExtResource("16_7ncdj")]([])

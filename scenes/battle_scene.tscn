@@ -1,4 +1,4 @@
-[gd_scene load_steps=72 format=3 uid="uid://ckkn8g3r0etlr"]
+[gd_scene format=3 uid="uid://ckkn8g3r0etlr"]
 
 [ext_resource type="Script" uid="uid://qxdr1enbvh8u" path="res://src/scripts/battle_character_actor_manager.gd" id="1_3w2at"]
 [ext_resource type="Script" uid="uid://c4iab0xsxxbni" path="res://src/scripts/battle engine/battle_state_machine.gd" id="2_4cala"]
@@ -204,7 +204,7 @@ _data = {
 &"info_show": SubResource("Animation_v1fkt")
 }
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_anfnf"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iy28q"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -212,7 +212,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wugj7"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_165gl"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -220,7 +220,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ve0wn"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_arw3n"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -228,7 +228,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4orek"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2ihny"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -236,7 +236,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q2271"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k2d6m"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -244,7 +244,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rt8h0"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hcmo8"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -252,7 +252,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ob3kg"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dcn0f"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -260,7 +260,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gu8yk"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yn2ap"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -268,7 +268,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_44r36"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v8541"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -276,7 +276,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_722qx"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vnhh6"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -284,7 +284,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kljd1"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j86qt"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -292,7 +292,7 @@ texture_margin_top = 3.0
 texture_margin_right = 3.0
 texture_margin_bottom = 3.0
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sdqfq"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qg24k"]
 resource_local_to_scene = true
 texture = ExtResource("19_1omjw")
 texture_margin_left = 3.0
@@ -437,51 +437,79 @@ _data = {
 &"notification_up": SubResource("Animation_wd45m")
 }
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_682i6"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fpcek"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_wap3j"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gh42v"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_x38m8"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_johx4"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ueb3l"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ywwa6"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_afe21"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_72ej4"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_73vmx"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_36ivb"]
 resource_local_to_scene = true
 shader = ExtResource("25_2ijvm")
 shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
 shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
 shader_parameter/line_thickness = 1.607
 
-[node name="battle_scene" type="Node2D"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_f8m0e"]
+resource_local_to_scene = true
+shader = ExtResource("25_2ijvm")
+shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
+shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
+shader_parameter/line_thickness = 1.607
 
-[node name="Control" type="Control" parent="."]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_preqo"]
+resource_local_to_scene = true
+shader = ExtResource("25_2ijvm")
+shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
+shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
+shader_parameter/line_thickness = 1.607
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4r5jg"]
+resource_local_to_scene = true
+shader = ExtResource("25_2ijvm")
+shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
+shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
+shader_parameter/line_thickness = 1.607
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dth3c"]
+resource_local_to_scene = true
+shader = ExtResource("25_2ijvm")
+shader_parameter/line_colour = Color(0.062, 0.0689, 0.2, 1)
+shader_parameter/character_colour = Color(1, 0.368627, 0.368627, 0)
+shader_parameter/line_thickness = 1.607
+
+[node name="battle_scene" type="Node2D" unique_id=558537985]
+
+[node name="Control" type="Control" parent="." unique_id=925304140]
 z_index = -3
 layout_mode = 3
 anchors_preset = 0
@@ -490,7 +518,7 @@ offset_bottom = 560.0
 mouse_filter = 2
 script = ExtResource("32_lm7c8")
 
-[node name="Overlay" type="ColorRect" parent="Control"]
+[node name="Overlay" type="ColorRect" parent="Control" unique_id=974783284]
 z_index = -1
 layout_mode = 0
 offset_right = 742.0
@@ -498,7 +526,7 @@ offset_bottom = 553.0
 mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
-[node name="BattleBg" type="TextureRect" parent="Control"]
+[node name="BattleBg" type="TextureRect" parent="Control" unique_id=298372440]
 z_index = -3
 material = SubResource("ShaderMaterial_1js62")
 layout_mode = 0
@@ -507,7 +535,7 @@ offset_bottom = 546.0
 mouse_filter = 2
 stretch_mode = 1
 
-[node name="BattleBg2" type="TextureRect" parent="Control"]
+[node name="BattleBg2" type="TextureRect" parent="Control" unique_id=1174914706]
 z_index = -3
 material = SubResource("ShaderMaterial_01v2e")
 layout_mode = 0
@@ -516,7 +544,7 @@ offset_bottom = 546.0
 mouse_filter = 2
 stretch_mode = 1
 
-[node name="ColorRect" type="ColorRect" parent="Control"]
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=87528192]
 modulate = Color(0.88, 0.88, 0.88, 1)
 z_index = -4
 layout_mode = 0
@@ -525,110 +553,108 @@ offset_bottom = 553.0
 mouse_filter = 2
 color = Color(0.528509, 0.44068, 0.495167, 1)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Control"]
-libraries = {
-&"": SubResource("AnimationLibrary_dgobb")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Control" unique_id=1640915165]
+libraries/ = SubResource("AnimationLibrary_dgobb")
 
-[node name="BattleActors" type="Node" parent="."]
+[node name="BattleActors" type="Node" parent="." unique_id=1833882394]
 
-[node name="Actors" type="Node" parent="BattleActors" node_paths=PackedStringArray("fx_factory", "exp_watch")]
+[node name="Actors" type="Node" parent="BattleActors" unique_id=653194062 node_paths=PackedStringArray("fx_factory", "exp_watch")]
 script = ExtResource("1_3w2at")
 fx_factory = NodePath("../../BattleFXFactory")
 exp_watch = NodePath("../../Variables/ExpereinceWatcher")
 
-[node name="EnemyPositions" type="Node" parent="BattleActors"]
+[node name="EnemyPositions" type="Node" parent="BattleActors" unique_id=833174803]
 
-[node name="1" type="Node2D" parent="BattleActors/EnemyPositions"]
+[node name="1" type="Node2D" parent="BattleActors/EnemyPositions" unique_id=623856344]
 position = Vector2(550, 250)
 
-[node name="2" type="Node2D" parent="BattleActors/EnemyPositions"]
+[node name="2" type="Node2D" parent="BattleActors/EnemyPositions" unique_id=698824845]
 position = Vector2(550, 300)
 
-[node name="3" type="Node2D" parent="BattleActors/EnemyPositions"]
+[node name="3" type="Node2D" parent="BattleActors/EnemyPositions" unique_id=458812213]
 position = Vector2(550, 350)
 
-[node name="4" type="Node2D" parent="BattleActors/EnemyPositions"]
+[node name="4" type="Node2D" parent="BattleActors/EnemyPositions" unique_id=1425202931]
 position = Vector2(550, 400)
 
-[node name="5" type="Node2D" parent="BattleActors/EnemyPositions"]
+[node name="5" type="Node2D" parent="BattleActors/EnemyPositions" unique_id=1726138407]
 position = Vector2(550, 450)
 
-[node name="PartyPositions" type="Node" parent="BattleActors"]
+[node name="PartyPositions" type="Node" parent="BattleActors" unique_id=1042285957]
 
-[node name="1" type="Node2D" parent="BattleActors/PartyPositions"]
+[node name="1" type="Node2D" parent="BattleActors/PartyPositions" unique_id=119255999]
 z_index = -1
 position = Vector2(180, 250)
 
-[node name="2" type="Node2D" parent="BattleActors/PartyPositions"]
+[node name="2" type="Node2D" parent="BattleActors/PartyPositions" unique_id=2105018585]
 z_index = -1
 position = Vector2(180, 300)
 
-[node name="3" type="Node2D" parent="BattleActors/PartyPositions"]
+[node name="3" type="Node2D" parent="BattleActors/PartyPositions" unique_id=1852704768]
 z_index = -1
 position = Vector2(180, 350)
 
-[node name="4" type="Node2D" parent="BattleActors/PartyPositions"]
+[node name="4" type="Node2D" parent="BattleActors/PartyPositions" unique_id=75262182]
 z_index = -1
 position = Vector2(180, 400)
 
-[node name="5" type="Node2D" parent="BattleActors/PartyPositions"]
+[node name="5" type="Node2D" parent="BattleActors/PartyPositions" unique_id=1795720719]
 z_index = -1
 position = Vector2(180, 450)
 
-[node name="BattleStateMachine" type="Node" parent="." node_paths=PackedStringArray("starting_state")]
+[node name="BattleStateMachine" type="Node" parent="." unique_id=1506666147 node_paths=PackedStringArray("starting_state")]
 script = ExtResource("2_4cala")
 starting_state = NodePath("Starter")
 
-[node name="Starter" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("queue_state", "actor_manager")]
+[node name="Starter" type="Node" parent="BattleStateMachine" unique_id=631799633 node_paths=PackedStringArray("queue_state", "actor_manager")]
 script = ExtResource("3_8yjjp")
 queue_state = NodePath("../Queue")
 actor_manager = NodePath("../../BattleActors/Actors")
 
-[node name="Queue" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("select_move_state")]
+[node name="Queue" type="Node" parent="BattleStateMachine" unique_id=2093514945 node_paths=PackedStringArray("select_move_state")]
 script = ExtResource("6_sc1mp")
 select_move_state = NodePath("../Select")
 
-[node name="Select" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("preform_move")]
+[node name="Select" type="Node" parent="BattleStateMachine" unique_id=1420934585 node_paths=PackedStringArray("preform_move")]
 script = ExtResource("5_agysm")
 preform_move = NodePath("../Process")
 
-[node name="Process" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("after_process_state")]
+[node name="Process" type="Node" parent="BattleStateMachine" unique_id=2084035552 node_paths=PackedStringArray("after_process_state")]
 script = ExtResource("7_x53et")
 after_process_state = NodePath("../PressTurn")
 
-[node name="PressTurn" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("queue_state")]
+[node name="PressTurn" type="Node" parent="BattleStateMachine" unique_id=1310907051 node_paths=PackedStringArray("queue_state")]
 script = ExtResource("7_am20o")
 queue_state = NodePath("../EndBattle")
 
-[node name="PressTurnSounds" type="AudioStreamPlayer2D" parent="BattleStateMachine/PressTurn"]
+[node name="PressTurnSounds" type="AudioStreamPlayer2D" parent="BattleStateMachine/PressTurn" unique_id=1572780225]
 stream = ExtResource("8_l5wts")
 
-[node name="EndBattle" type="Node" parent="BattleStateMachine" node_paths=PackedStringArray("queue_state")]
+[node name="EndBattle" type="Node" parent="BattleStateMachine" unique_id=1092936205 node_paths=PackedStringArray("queue_state")]
 script = ExtResource("8_j42ai")
 overworld_scene = "res://scenes/overworld_scene.tscn"
 queue_state = NodePath("../Queue")
 
-[node name="Variables" type="Node" parent="."]
+[node name="Variables" type="Node" parent="." unique_id=1475814128]
 script = ExtResource("7_amfna")
 final_press_turn_flag = 5
 
-[node name="Behaviour" type="Node" parent="Variables"]
+[node name="Behaviour" type="Node" parent="Variables" unique_id=11985136]
 script = ExtResource("9_h0ylf")
 
-[node name="MoveTargetSelect" type="Node" parent="Variables"]
+[node name="MoveTargetSelect" type="Node" parent="Variables" unique_id=1742011231]
 script = ExtResource("10_g8410")
 
-[node name="ExpereinceWatcher" type="Node" parent="Variables" node_paths=PackedStringArray("score_GUI", "score_add_GUI")]
+[node name="ExpereinceWatcher" type="Node" parent="Variables" unique_id=1057117262 node_paths=PackedStringArray("score_GUI", "score_add_GUI")]
 script = ExtResource("13_brywo")
 score_GUI = NodePath("../../BattleCanvasLayer/HBoxContainer/Score")
 score_add_GUI = NodePath("../../BattleCanvasLayer/HBoxContainer/Score Add")
 
-[node name="BattleCanvasLayer" type="CanvasLayer" parent="."]
+[node name="BattleCanvasLayer" type="CanvasLayer" parent="." unique_id=1749611111]
 offset = Vector2(150, 30)
 transform = Transform2D(1, 0, 0, 1, 150, 30)
 
-[node name="Target Menu" type="Panel" parent="BattleCanvasLayer"]
+[node name="Target Menu" type="Panel" parent="BattleCanvasLayer" unique_id=145130505]
 self_modulate = Color(1, 1, 1, 0)
 z_index = 9
 anchors_preset = -1
@@ -641,8 +667,8 @@ offset_bottom = -73.12
 pivot_offset = Vector2(507, 71)
 script = ExtResource("8_1e15q")
 
-[node name="back" type="Button" parent="BattleCanvasLayer/Target Menu"]
-layout_mode = 2
+[node name="back" type="Button" parent="BattleCanvasLayer/Target Menu" unique_id=1832339849]
+layout_mode = 0
 offset_left = 874.12
 offset_top = 58.0
 offset_right = 987.12
@@ -650,12 +676,10 @@ offset_bottom = 89.0
 theme = ExtResource("17_ubshc")
 text = "Back"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Target Menu"]
-libraries = {
-&"": SubResource("AnimationLibrary_ecoer")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Target Menu" unique_id=1648753968]
+libraries/ = SubResource("AnimationLibrary_ecoer")
 
-[node name="CharacterInfo" type="Panel" parent="BattleCanvasLayer/Target Menu"]
+[node name="CharacterInfo" type="Panel" parent="BattleCanvasLayer/Target Menu" unique_id=530539885]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -666,7 +690,7 @@ offset_bottom = -54.0
 theme = ExtResource("17_ubshc")
 script = ExtResource("17_2ggqq")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Target Menu/CharacterInfo"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Target Menu/CharacterInfo" unique_id=1051232940]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -681,24 +705,22 @@ theme_override_font_sizes/normal_font_size = 25
 bbcode_enabled = true
 fit_content = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Target Menu/CharacterInfo"]
-libraries = {
-&"": SubResource("AnimationLibrary_4luyb")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Target Menu/CharacterInfo" unique_id=1233092789]
+libraries/ = SubResource("AnimationLibrary_4luyb")
 
-[node name="Status" type="HBoxContainer" parent="BattleCanvasLayer/Target Menu/CharacterInfo"]
+[node name="Status" type="HBoxContainer" parent="BattleCanvasLayer/Target Menu/CharacterInfo" unique_id=466318802]
 layout_mode = 0
 offset_top = 57.0
 offset_right = 224.0
 offset_bottom = 83.0
 theme_override_constants/separation = 25
 
-[node name="CursorSound" type="AudioStreamPlayer2D" parent="BattleCanvasLayer/Target Menu/CharacterInfo"]
+[node name="CursorSound" type="AudioStreamPlayer2D" parent="BattleCanvasLayer/Target Menu/CharacterInfo" unique_id=566704199]
 stream = ExtResource("18_1wiqb")
 volume_db = -0.6
 pitch_scale = 1.18
 
-[node name="Attack Menu" type="Panel" parent="BattleCanvasLayer"]
+[node name="Attack Menu" type="Panel" parent="BattleCanvasLayer" unique_id=1303606421]
 visible = false
 z_index = 9
 offset_left = 210.0
@@ -710,13 +732,13 @@ size_flags_vertical = 8
 theme = ExtResource("17_ubshc")
 script = ExtResource("10_fffb2")
 
-[node name="Skills" type="Panel" parent="BattleCanvasLayer/Attack Menu"]
+[node name="Skills" type="Panel" parent="BattleCanvasLayer/Attack Menu" unique_id=594795610]
 layout_mode = 0
 offset_top = -31.61
 offset_right = 202.0
 offset_bottom = 5.39
 
-[node name="MoveInfo" type="RichTextLabel" parent="BattleCanvasLayer/Attack Menu/Skills"]
+[node name="MoveInfo" type="RichTextLabel" parent="BattleCanvasLayer/Attack Menu/Skills" unique_id=1848202789]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 8.0
@@ -725,115 +747,113 @@ offset_bottom = 34.0
 bbcode_enabled = true
 text = "Skills"
 
-[node name="ScrollContainer" type="ScrollContainer" parent="BattleCanvasLayer/Attack Menu"]
-layout_mode = 2
+[node name="ScrollContainer" type="ScrollContainer" parent="BattleCanvasLayer/Attack Menu" unique_id=2000051251]
+layout_mode = 0
 offset_left = 12.0
 offset_top = 11.0
 offset_right = 331.0
 offset_bottom = 344.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="BattleCanvasLayer/Attack Menu/ScrollContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="BattleCanvasLayer/Attack Menu/ScrollContainer" unique_id=461220980]
 custom_minimum_size = Vector2(258.48, 90.26)
 layout_mode = 2
 theme_override_constants/separation = 25
 
-[node name="Button" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=289468398 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_anfnf")
-theme_override_styles/normal = SubResource("StyleBoxTexture_anfnf")
+theme_override_styles/normal = SubResource("StyleBoxTexture_iy28q")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_iy28q")
 
-[node name="Button2" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button2" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1910909905 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_wugj7")
-theme_override_styles/normal = SubResource("StyleBoxTexture_wugj7")
+theme_override_styles/normal = SubResource("StyleBoxTexture_165gl")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_165gl")
 
-[node name="Button3" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button3" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=445550767 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_ve0wn")
-theme_override_styles/normal = SubResource("StyleBoxTexture_ve0wn")
+theme_override_styles/normal = SubResource("StyleBoxTexture_arw3n")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_arw3n")
 
-[node name="Button4" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button4" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1316585047 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_4orek")
-theme_override_styles/normal = SubResource("StyleBoxTexture_4orek")
+theme_override_styles/normal = SubResource("StyleBoxTexture_2ihny")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2ihny")
 
-[node name="Button5" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button5" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=668664110 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_q2271")
-theme_override_styles/normal = SubResource("StyleBoxTexture_q2271")
+theme_override_styles/normal = SubResource("StyleBoxTexture_k2d6m")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_k2d6m")
 
-[node name="Button6" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button6" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=999114512 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_rt8h0")
-theme_override_styles/normal = SubResource("StyleBoxTexture_rt8h0")
+theme_override_styles/normal = SubResource("StyleBoxTexture_hcmo8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hcmo8")
 
-[node name="Button7" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button7" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1368465704 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_ob3kg")
-theme_override_styles/normal = SubResource("StyleBoxTexture_ob3kg")
+theme_override_styles/normal = SubResource("StyleBoxTexture_dcn0f")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dcn0f")
 
-[node name="Button8" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button8" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=679312823 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_gu8yk")
-theme_override_styles/normal = SubResource("StyleBoxTexture_gu8yk")
+theme_override_styles/normal = SubResource("StyleBoxTexture_yn2ap")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yn2ap")
 
-[node name="Button9" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button9" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=450836449 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_44r36")
-theme_override_styles/normal = SubResource("StyleBoxTexture_44r36")
+theme_override_styles/normal = SubResource("StyleBoxTexture_v8541")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_v8541")
 
-[node name="Button10" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button10" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1043749756 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_722qx")
-theme_override_styles/normal = SubResource("StyleBoxTexture_722qx")
+theme_override_styles/normal = SubResource("StyleBoxTexture_vnhh6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vnhh6")
 
-[node name="Button11" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button11" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1247988332 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_kljd1")
-theme_override_styles/normal = SubResource("StyleBoxTexture_kljd1")
+theme_override_styles/normal = SubResource("StyleBoxTexture_j86qt")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_j86qt")
 
-[node name="Button12" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" instance=ExtResource("11_gjgmc")]
+[node name="Button12" parent="BattleCanvasLayer/Attack Menu/ScrollContainer/VBoxContainer" unique_id=1660873334 instance=ExtResource("11_gjgmc")]
 custom_minimum_size = Vector2(90, 25)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/pressed = SubResource("StyleBoxTexture_sdqfq")
-theme_override_styles/normal = SubResource("StyleBoxTexture_sdqfq")
+theme_override_styles/normal = SubResource("StyleBoxTexture_qg24k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qg24k")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Attack Menu"]
-libraries = {
-&"": SubResource("AnimationLibrary_n8b7w")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Attack Menu" unique_id=534034176]
+libraries/ = SubResource("AnimationLibrary_n8b7w")
 
-[node name="Panel" type="Panel" parent="BattleCanvasLayer/Attack Menu"]
+[node name="Panel" type="Panel" parent="BattleCanvasLayer/Attack Menu" unique_id=79334932]
 layout_mode = 0
 offset_left = 344.0
 offset_top = 3.0
 offset_right = 590.0
 offset_bottom = 367.0
 
-[node name="MoveInfo" type="RichTextLabel" parent="BattleCanvasLayer/Attack Menu/Panel"]
+[node name="MoveInfo" type="RichTextLabel" parent="BattleCanvasLayer/Attack Menu/Panel" unique_id=1382314215]
 layout_mode = 0
 offset_left = 10.0
 offset_top = 8.0
@@ -841,7 +861,7 @@ offset_right = 229.0
 offset_bottom = 348.0
 bbcode_enabled = true
 
-[node name="Notification Panel" type="Panel" parent="BattleCanvasLayer"]
+[node name="Notification Panel" type="Panel" parent="BattleCanvasLayer" unique_id=452751308]
 visible = false
 anchors_preset = 8
 anchor_left = 0.5
@@ -858,7 +878,7 @@ pivot_offset = Vector2(192.5, 33)
 theme = ExtResource("17_ubshc")
 script = ExtResource("22_g4le8")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Notification Panel"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Notification Panel" unique_id=66265656]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -875,16 +895,14 @@ bbcode_enabled = true
 text = "OK"
 fit_content = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Notification Panel"]
-libraries = {
-&"": SubResource("AnimationLibrary_m6wx8")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BattleCanvasLayer/Notification Panel" unique_id=946185994]
+libraries/ = SubResource("AnimationLibrary_m6wx8")
 
-[node name="PressTurnUI" type="CanvasLayer" parent="BattleCanvasLayer"]
+[node name="PressTurnUI" type="CanvasLayer" parent="BattleCanvasLayer" unique_id=383077516]
 layer = 99
 script = ExtResource("18_d32v8")
 
-[node name="PressTurnContainer" type="HBoxContainer" parent="BattleCanvasLayer/PressTurnUI"]
+[node name="PressTurnContainer" type="HBoxContainer" parent="BattleCanvasLayer/PressTurnUI" unique_id=201209893]
 custom_minimum_size = Vector2(30, 30)
 anchors_preset = -1
 anchor_left = 0.0190972
@@ -898,87 +916,87 @@ size_flags_vertical = 0
 theme_override_constants/separation = 45
 metadata/_edit_use_anchors_ = true
 
-[node name="PressTurnIcon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=242833691 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon" index="1"]
-material = SubResource("ShaderMaterial_682i6")
+material = SubResource("ShaderMaterial_fpcek")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon2" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon2" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=1404040434 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon2" index="1"]
-material = SubResource("ShaderMaterial_wap3j")
+material = SubResource("ShaderMaterial_gh42v")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon3" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon3" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=1679665054 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon3" index="1"]
-material = SubResource("ShaderMaterial_x38m8")
+material = SubResource("ShaderMaterial_johx4")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon4" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon4" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=278561784 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon4" index="1"]
-material = SubResource("ShaderMaterial_ueb3l")
+material = SubResource("ShaderMaterial_ywwa6")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon5" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon5" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=182148780 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon5" index="1"]
-material = SubResource("ShaderMaterial_afe21")
+material = SubResource("ShaderMaterial_72ej4")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon6" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon6" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=193296507 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon6" index="1"]
-material = SubResource("ShaderMaterial_73vmx")
+material = SubResource("ShaderMaterial_36ivb")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon7" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon7" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=1812696826 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon7" index="1"]
-material = SubResource("ShaderMaterial_73vmx")
+material = SubResource("ShaderMaterial_f8m0e")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon8" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon8" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=1996012563 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon8" index="1"]
-material = SubResource("ShaderMaterial_73vmx")
+material = SubResource("ShaderMaterial_preqo")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon9" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon9" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=1426094868 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon9" index="1"]
-material = SubResource("ShaderMaterial_73vmx")
+material = SubResource("ShaderMaterial_4r5jg")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="PressTurnIcon10" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" instance=ExtResource("18_iu8l8")]
+[node name="PressTurnIcon10" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer" unique_id=226036333 instance=ExtResource("18_iu8l8")]
 layout_mode = 2
 
 [node name="Icon" parent="BattleCanvasLayer/PressTurnUI/PressTurnContainer/PressTurnIcon10" index="1"]
-material = SubResource("ShaderMaterial_73vmx")
+material = SubResource("ShaderMaterial_dth3c")
 offset_right = 20.0
 offset_bottom = -13.0
 
-[node name="EXP Bonuses" type="Panel" parent="BattleCanvasLayer"]
+[node name="EXP Bonuses" type="Panel" parent="BattleCanvasLayer" unique_id=321263436]
 visible = false
 z_index = 97
 offset_left = 200.0
@@ -988,7 +1006,7 @@ offset_bottom = 342.0
 theme = ExtResource("17_ubshc")
 script = ExtResource("23_ioo5t")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses" unique_id=1220425452]
 layout_mode = 0
 offset_left = 7.0
 offset_top = 7.0
@@ -997,7 +1015,7 @@ offset_bottom = 211.0
 theme_override_font_sizes/normal_font_size = 25
 bbcode_enabled = true
 
-[node name="Continue" type="Button" parent="BattleCanvasLayer/EXP Bonuses"]
+[node name="Continue" type="Button" parent="BattleCanvasLayer/EXP Bonuses" unique_id=1239078515]
 layout_mode = 0
 offset_left = 160.0
 offset_top = 270.0
@@ -1005,7 +1023,7 @@ offset_right = 272.0
 offset_bottom = 312.0
 text = "Continue"
 
-[node name="Learned Skills" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses"]
+[node name="Learned Skills" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses" unique_id=2026176797]
 layout_mode = 0
 offset_left = 266.0
 offset_top = 5.0
@@ -1013,7 +1031,7 @@ offset_right = 506.0
 offset_bottom = 218.0
 bbcode_enabled = true
 
-[node name="Total" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses"]
+[node name="Total" type="RichTextLabel" parent="BattleCanvasLayer/EXP Bonuses" unique_id=212741764]
 layout_mode = 0
 offset_left = 7.0
 offset_top = 216.0
@@ -1022,7 +1040,7 @@ offset_bottom = 261.0
 theme_override_font_sizes/normal_font_size = 30
 bbcode_enabled = true
 
-[node name="Character stats" type="Panel" parent="BattleCanvasLayer"]
+[node name="Character stats" type="Panel" parent="BattleCanvasLayer" unique_id=524519667]
 visible = false
 z_index = 97
 offset_left = 208.0
@@ -1031,7 +1049,7 @@ offset_right = 757.0
 offset_bottom = 657.1
 theme = ExtResource("17_ubshc")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="BattleCanvasLayer/Character stats"]
+[node name="VBoxContainer" type="VBoxContainer" parent="BattleCanvasLayer/Character stats" unique_id=1853384418]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.00728597
@@ -1041,15 +1059,15 @@ offset_right = 3.48022
 offset_bottom = 0.000366211
 metadata/_edit_use_anchors_ = true
 
-[node name="LevelName" parent="BattleCanvasLayer/Character stats/VBoxContainer" instance=ExtResource("28_7kwon")]
+[node name="LevelName" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=622357325 instance=ExtResource("28_7kwon")]
 layout_mode = 2
 show_level_up = false
 
-[node name="Panel2" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer"]
+[node name="Panel2" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=837816098]
 custom_minimum_size = Vector2(90, 30)
 layout_mode = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Panel2"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Panel2" unique_id=797360111]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 7.0
@@ -1059,14 +1077,14 @@ bbcode_enabled = true
 text = "Elemental Potential
 "
 
-[node name="Potential" parent="BattleCanvasLayer/Character stats/VBoxContainer" instance=ExtResource("28_jcgnj")]
+[node name="Potential" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=860210108 instance=ExtResource("28_jcgnj")]
 layout_mode = 2
 
-[node name="Header2" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer"]
+[node name="Header2" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=757122042]
 custom_minimum_size = Vector2(90, 30)
 layout_mode = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Header2"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Header2" unique_id=1268445100]
 layout_mode = 0
 offset_top = 8.0
 offset_right = 398.0
@@ -1074,25 +1092,25 @@ offset_bottom = 33.0
 bbcode_enabled = true
 text = "Skills"
 
-[node name="SkillsDesc" type="HBoxContainer" parent="BattleCanvasLayer/Character stats/VBoxContainer"]
+[node name="SkillsDesc" type="HBoxContainer" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=1011087526]
 layout_mode = 2
 
-[node name="Skills" parent="BattleCanvasLayer/Character stats/VBoxContainer/SkillsDesc" node_paths=PackedStringArray("skill_description") instance=ExtResource("29_f8sl5")]
+[node name="Skills" parent="BattleCanvasLayer/Character stats/VBoxContainer/SkillsDesc" unique_id=1923217242 node_paths=PackedStringArray("skill_description") instance=ExtResource("29_f8sl5")]
 custom_minimum_size = Vector2(266.535, 140.145)
 layout_mode = 2
 skill_description = NodePath("../SkillDesc")
 
-[node name="SkillDesc" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/SkillsDesc"]
+[node name="SkillDesc" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/SkillsDesc" unique_id=1969870564]
 custom_minimum_size = Vector2(256.55, 127.695)
 layout_mode = 2
 bbcode_enabled = true
 text = "Click on a skill to show the description."
 
-[node name="Panel" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer"]
+[node name="Panel" type="Panel" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=1764969478]
 custom_minimum_size = Vector2(90, 30)
 layout_mode = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Panel"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/Character stats/VBoxContainer/Panel" unique_id=1150218140]
 layout_mode = 0
 offset_left = 8.0
 offset_top = 7.0
@@ -1102,22 +1120,22 @@ bbcode_enabled = true
 text = "Elemental Affinities
 "
 
-[node name="Affinity" parent="BattleCanvasLayer/Character stats/VBoxContainer" instance=ExtResource("28_2io8s")]
+[node name="Affinity" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=1072471190 instance=ExtResource("28_2io8s")]
 layout_mode = 2
 
-[node name="Stats" parent="BattleCanvasLayer/Character stats/VBoxContainer" instance=ExtResource("30_7g773")]
+[node name="Stats" parent="BattleCanvasLayer/Character stats/VBoxContainer" unique_id=693721706 instance=ExtResource("30_7g773")]
 layout_mode = 2
 
-[node name="UIAlignEnemy" type="VBoxContainer" parent="BattleCanvasLayer"]
+[node name="UIAlignEnemy" type="VBoxContainer" parent="BattleCanvasLayer" unique_id=440594355]
 custom_minimum_size = Vector2(140, 0)
-layout_direction = 1
 offset_left = 965.0
 offset_top = 117.0
 offset_right = 1105.0
 offset_bottom = 377.0
+layout_direction = 1
 theme_override_constants/separation = 100
 
-[node name="UIAlignParty" type="VBoxContainer" parent="BattleCanvasLayer"]
+[node name="UIAlignParty" type="VBoxContainer" parent="BattleCanvasLayer" unique_id=1870802499]
 z_index = -1
 anchors_preset = -1
 anchor_left = -0.109375
@@ -1129,13 +1147,13 @@ grow_vertical = 2
 theme_override_constants/separation = 100
 metadata/_edit_use_anchors_ = true
 
-[node name="HBoxContainer" type="HBoxContainer" parent="BattleCanvasLayer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="BattleCanvasLayer" unique_id=254590272]
 offset_left = -140.0
 offset_top = 49.0
 offset_right = 204.0
 offset_bottom = 117.0
 
-[node name="Score" type="RichTextLabel" parent="BattleCanvasLayer/HBoxContainer"]
+[node name="Score" type="RichTextLabel" parent="BattleCanvasLayer/HBoxContainer" unique_id=695454207]
 custom_minimum_size = Vector2(230, 0)
 layout_mode = 2
 theme = ExtResource("17_ubshc")
@@ -1146,13 +1164,13 @@ text = "
 fit_content = true
 scroll_active = false
 
-[node name="Score Add" type="RichTextLabel" parent="BattleCanvasLayer/HBoxContainer"]
+[node name="Score Add" type="RichTextLabel" parent="BattleCanvasLayer/HBoxContainer" unique_id=343403356]
 custom_minimum_size = Vector2(90, 0)
 layout_mode = 2
 theme = ExtResource("17_ubshc")
 bbcode_enabled = true
 
-[node name="EnemyBehaviourDisplay" type="Panel" parent="BattleCanvasLayer" node_paths=PackedStringArray("npc_behaviour_node")]
+[node name="EnemyBehaviourDisplay" type="Panel" parent="BattleCanvasLayer" unique_id=458826766 node_paths=PackedStringArray("npc_behaviour_node")]
 offset_left = 800.0
 offset_top = 436.0
 offset_right = 1118.0
@@ -1161,7 +1179,7 @@ theme = ExtResource("17_ubshc")
 script = ExtResource("32_iy28q")
 npc_behaviour_node = NodePath("../../Variables/Behaviour")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/EnemyBehaviourDisplay"]
+[node name="RichTextLabel" type="RichTextLabel" parent="BattleCanvasLayer/EnemyBehaviourDisplay" unique_id=552538658]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -1174,10 +1192,10 @@ grow_horizontal = 2
 grow_vertical = 2
 bbcode_enabled = true
 
-[node name="BattleFXFactory" type="Node" parent="."]
+[node name="BattleFXFactory" type="Node" parent="." unique_id=1129881167]
 script = ExtResource("15_3gnxd")
 
-[node name="BattleCamera2D" type="Camera2D" parent="."]
+[node name="BattleCamera2D" type="Camera2D" parent="." unique_id=426395246]
 position = Vector2(381.87, 322)
 offset = Vector2(-14.73, -9.125)
 ignore_rotation = false

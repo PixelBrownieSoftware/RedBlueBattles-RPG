@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_stamina" load_steps=16 format=3 uid="uid://dttvaj5cg8ujv"]
+[gd_resource type="Resource" script_class="status_stamina" format=3 uid="uid://dttvaj5cg8ujv"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_qu7v5"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="3_ltmc4"]
@@ -9,12 +9,10 @@
 [sub_resource type="Resource" id="Resource_tpna2"]
 script = ExtResource("3_ltmc4")
 elementalName = "Electric"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_i1tmy"]
 script = ExtResource("3_ltmc4")
 elementalName = "Fire"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_ltmc4"]
 script = ExtResource("3_ltmc4")
@@ -29,7 +27,6 @@ affinity = 0.75
 [sub_resource type="Resource" id="Resource_0fanv"]
 script = ExtResource("3_ltmc4")
 elementalName = "Peirce"
-affinity = 1.0
 
 [sub_resource type="Resource" id="Resource_3ly4j"]
 script = ExtResource("3_ltmc4")
@@ -65,11 +62,8 @@ script = ExtResource("5_0fanv")
 damage = 2
 name = "Sleepy"
 turn_duration = 2
-effects_to_remove = Array[ExtResource("1_qu7v5")]([])
 elemental_affinity_change = Array[ExtResource("3_ltmc4")]([SubResource("Resource_tpna2"), SubResource("Resource_i1tmy"), SubResource("Resource_ltmc4"), SubResource("Resource_tsnit"), SubResource("Resource_0fanv"), SubResource("Resource_3ly4j"), SubResource("Resource_20iip"), SubResource("Resource_ij4ht"), SubResource("Resource_kyj2j")])
 stat_changes = SubResource("Resource_kaj6f")
 icon = ExtResource("4_tpna2")
 round_start = true
-after_action = false
-turn_start = false
 contribute_multipler = true

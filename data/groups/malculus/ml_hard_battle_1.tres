@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=21 format=3 uid="uid://b28wvrjcfr86c"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://b28wvrjcfr86c"]
 
 [ext_resource type="Resource" uid="uid://bpamjdagrg4s" path="res://data/characters/Enemies/blackler.tres" id="1_3m652"]
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_qlv6m"]
@@ -22,8 +22,6 @@ character = ExtResource("1_3m652")
 skills = Array[ExtResource("4_6oa6c")]([ExtResource("4_l68b6")])
 min_level = 23
 max_level = 28
-inclusion_flag_requirements = Array[ExtResource("3_5tf67")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_wcqd3"]
 script = ExtResource("2_w4h3m")
@@ -31,8 +29,6 @@ character = ExtResource("3_up201")
 skills = Array[ExtResource("4_6oa6c")]([ExtResource("6_kowrq")])
 min_level = 23
 max_level = 28
-inclusion_flag_requirements = Array[ExtResource("3_5tf67")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_81oks"]
 script = ExtResource("2_w4h3m")
@@ -40,8 +36,6 @@ character = ExtResource("4_xu6ls")
 skills = Array[ExtResource("4_6oa6c")]([ExtResource("6_xnwun")])
 min_level = 23
 max_level = 28
-inclusion_flag_requirements = Array[ExtResource("3_5tf67")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_lbuj2"]
 script = ExtResource("2_w4h3m")
@@ -49,8 +43,6 @@ character = ExtResource("5_okecl")
 skills = Array[ExtResource("4_6oa6c")]([ExtResource("7_yeie0")])
 min_level = 23
 max_level = 28
-inclusion_flag_requirements = Array[ExtResource("3_5tf67")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_511ey"]
 script = ExtResource("2_w4h3m")
@@ -58,10 +50,7 @@ character = ExtResource("6_65sl4")
 skills = Array[ExtResource("4_6oa6c")]([ExtResource("12_l1x7e")])
 min_level = 24
 max_level = 28
-inclusion_flag_requirements = Array[ExtResource("3_5tf67")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("1_qlv6m")
 opponents = Array[ExtResource("2_w4h3m")]([SubResource("Resource_abv0h"), SubResource("Resource_wcqd3"), SubResource("Resource_81oks"), SubResource("Resource_lbuj2"), SubResource("Resource_511ey")])
-rewards = Array[ExtResource("14_oobm8")]([])

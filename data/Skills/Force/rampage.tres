@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=10 format=3 uid="uid://d3wggvfc4mplg"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://d3wggvfc4mplg"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_dk3fq"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_22xax"]
@@ -10,14 +10,10 @@
 [sub_resource type="Resource" id="Resource_f4hr5"]
 script = ExtResource("2_mjsy4")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_sqdqy"]
 script = ExtResource("2_mjsy4")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_mp6mu"]
 script = ExtResource("4_njwv4")
@@ -31,16 +27,10 @@ luck = 0
 [resource]
 script = ExtResource("3_10dog")
 name = "Rampage"
-learnable = true
-can_select_inactive = false
 power = 5
 stamina_cost = 2
 repeat_min = 2
 repeat_max = 3
 stat_requirement = SubResource("Resource_mp6mu")
-skill_scope = 1
 skill_element = ExtResource("3_msl5u")
 skill_animation = Array[ExtResource("2_mjsy4")]([SubResource("Resource_f4hr5"), SubResource("Resource_sqdqy")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_22xax")]([])
-effects_to_add = Array[ExtResource("1_dk3fq")]([])

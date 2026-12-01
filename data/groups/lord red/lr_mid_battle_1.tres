@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=21 format=3 uid="uid://cwrjy4fq7xmd0"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://cwrjy4fq7xmd0"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_ns6rn"]
 [ext_resource type="Resource" uid="uid://dtiii6cayoafh" path="res://data/characters/Enemies/pinkler.tres" id="2_nf3h2"]
@@ -20,11 +20,8 @@
 [sub_resource type="Resource" id="Resource_c1v2j"]
 script = ExtResource("1_ns6rn")
 character = ExtResource("11_j2nch")
-skills = Array[ExtResource("4_cmsre")]([])
 min_level = 16
 max_level = 16
-inclusion_flag_requirements = Array[ExtResource("3_1nekj")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_3lo37"]
 script = ExtResource("1_ns6rn")
@@ -32,8 +29,6 @@ character = ExtResource("2_nf3h2")
 skills = Array[ExtResource("4_cmsre")]([ExtResource("4_p2h3r"), ExtResource("6_84b7w")])
 min_level = 18
 max_level = 18
-inclusion_flag_requirements = Array[ExtResource("3_1nekj")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_32ucd"]
 script = ExtResource("1_ns6rn")
@@ -41,8 +36,6 @@ character = ExtResource("4_ikroa")
 skills = Array[ExtResource("4_cmsre")]([ExtResource("5_6r4yp"), ExtResource("6_84b7w"), ExtResource("7_gmiy0")])
 min_level = 18
 max_level = 18
-inclusion_flag_requirements = Array[ExtResource("3_1nekj")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_xea3k"]
 script = ExtResource("1_ns6rn")
@@ -50,10 +43,7 @@ character = ExtResource("4_ikroa")
 skills = Array[ExtResource("4_cmsre")]([ExtResource("9_m214q"), ExtResource("10_ipmbp"), ExtResource("12_25uwy"), ExtResource("13_ddvcm")])
 min_level = 18
 max_level = 18
-inclusion_flag_requirements = Array[ExtResource("3_1nekj")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("5_do8dk")
 opponents = Array[ExtResource("1_ns6rn")]([SubResource("Resource_c1v2j"), SubResource("Resource_3lo37"), SubResource("Resource_32ucd"), SubResource("Resource_xea3k")])
-rewards = Array[ExtResource("15_0m2x7")]([])

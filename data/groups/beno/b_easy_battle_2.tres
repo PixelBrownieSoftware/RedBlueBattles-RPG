@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=13 format=3 uid="uid://d2e0kkck4eqkb"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://d2e0kkck4eqkb"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_a6iep"]
 [ext_resource type="Script" uid="uid://c7geqf83mrtos" path="res://src/scripts/gl_flag.gd" id="3_0j3g1"]
@@ -17,8 +17,6 @@ character = ExtResource("4_8vxrt")
 skills = Array[ExtResource("4_cqyel")]([ExtResource("4_i62vj")])
 min_level = 7
 max_level = 8
-inclusion_flag_requirements = Array[ExtResource("3_0j3g1")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_ef1rn"]
 script = ExtResource("1_a6iep")
@@ -26,10 +24,7 @@ character = ExtResource("6_eikgp")
 skills = Array[ExtResource("4_cqyel")]([ExtResource("6_2jah4"), ExtResource("8_hcylq")])
 min_level = 7
 max_level = 8
-inclusion_flag_requirements = Array[ExtResource("3_0j3g1")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("5_8f6dy")
 opponents = Array[ExtResource("1_a6iep")]([SubResource("Resource_kodbc"), SubResource("Resource_ef1rn")])
-rewards = Array[ExtResource("9_eikgp")]([])

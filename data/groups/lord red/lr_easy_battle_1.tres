@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=10 format=3 uid="uid://dp0nw3gmr76s8"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://dp0nw3gmr76s8"]
 
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_f52yl"]
 [ext_resource type="Resource" uid="uid://dtiii6cayoafh" path="res://data/characters/Enemies/pinkler.tres" id="1_we840"]
@@ -11,22 +11,13 @@
 [sub_resource type="Resource" id="Resource_3lo37"]
 script = ExtResource("2_6upsl")
 character = ExtResource("1_we840")
-skills = Array[ExtResource("4_6ub64")]([])
-min_level = 1
 max_level = 5
-inclusion_flag_requirements = Array[ExtResource("3_2034y")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_32ucd"]
 script = ExtResource("2_6upsl")
 character = ExtResource("3_vhhci")
-skills = Array[ExtResource("4_6ub64")]([])
-min_level = 1
 max_level = 4
-inclusion_flag_requirements = Array[ExtResource("3_2034y")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("1_f52yl")
 opponents = Array[ExtResource("2_6upsl")]([SubResource("Resource_3lo37"), SubResource("Resource_32ucd")])
-rewards = Array[ExtResource("6_v6p45")]([])

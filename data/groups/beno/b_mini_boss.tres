@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=18 format=3 uid="uid://oooh4cgtb157"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://oooh4cgtb157"]
 
 [ext_resource type="Resource" uid="uid://bwkdvau2fffjw" path="res://data/characters/Bosses/daleth.tres" id="1_mnhtg"]
 [ext_resource type="Script" uid="uid://mwrbgjf2xrq6" path="res://src/scripts/battle group/battle_group_data.gd" id="1_moivp"]
@@ -18,18 +18,14 @@ character = ExtResource("1_mnhtg")
 skills = Array[ExtResource("4_1wjcx")]([ExtResource("4_geol8"), ExtResource("5_5m500")])
 min_level = 11
 max_level = 11
-inclusion_flag_requirements = Array[ExtResource("8_d11w2")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_3qdlp"]
 script = ExtResource("8_d11w2")
 name = "buckler_unlocked"
-flag = false
 
 [sub_resource type="Resource" id="Resource_ahgdp"]
 script = ExtResource("9_cwhro")
 character = ExtResource("7_7qiyk")
-level = 1
 flag_req = SubResource("Resource_3qdlp")
 
 [sub_resource type="Resource" id="Resource_mtbkt"]
@@ -40,7 +36,6 @@ flag = true
 [sub_resource type="Resource" id="Resource_1rt02"]
 script = ExtResource("8_d11w2")
 name = "buckler_unlocked"
-flag = false
 
 [sub_resource type="Resource" id="Resource_4tss1"]
 script = ExtResource("10_51wwf")

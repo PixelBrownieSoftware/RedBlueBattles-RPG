@@ -71,6 +71,14 @@ var side_option_button: OptionButton
 var group_member_item_list: ItemList
 var loaded_group_members: Array[Dictionary] = []
 
+# Batch Testing (multiple test cases + results)
+var test_queue: Array[Dictionary] = []
+var queue_list: ItemList
+var batch_results_tree: Tree
+var batch_summary_label: Label
+var result_tabs: TabContainer
+var _batch_ui_ready: bool = false
+
 # Loaded Data Arrays
 var characters: Array = []
 var skills: Array = []
@@ -109,6 +117,7 @@ func _ready() -> void:
 	_setup_character_search_ui()
 	_setup_skill_element_filter_ui()
 	_setup_group_import_ui()
+	_setup_batch_test_ui()
 
 	if is_instance_valid(refresh_button):
 		refresh_button.pressed.connect(_load_all_data)
@@ -694,6 +703,37 @@ func _calculate_damage() -> void:
 	var attacker_lvl := int(attacker_level_slider.value) if is_instance_valid(attacker_level_slider) else 1
 	var defender_lvl := int(defender_level_slider.value) if is_instance_valid(defender_level_slider) else 1
 
+	var result := _evaluate_case(
+		attacker_base, attacker_lvl,
+		defender_base, defender_lvl,
+		selected_skill,
+		_get_checked_statuses(attacker_status_checks),
+		_get_checked_statuses(defender_status_checks)
+	)
+
+	if result.is_empty():
+		return
+
+	_render_single_result(result)
+
+
+func _get_checked_statuses(check_dict: Dictionary) -> Array[status_effect]:
+	var checked: Array[status_effect] = []
+	for st in status_effects:
+		if check_dict.has(st) and is_instance_valid(check_dict[st]) and check_dict[st].button_pressed:
+			checked.append(st)
+	return checked
+
+
+# Runs a single attacker-vs-defender simulation and returns a plain results
+# dictionary (no node references). The temporary battle_character_data nodes are
+# freed before returning, so the dictionary is safe to keep around.
+func _evaluate_case(attacker_base: battle_character_base, attacker_lvl: int,
+		defender_base: battle_character_base, defender_lvl: int, skill: rpg_skill,
+		atk_statuses: Array[status_effect], def_statuses: Array[status_effect]) -> Dictionary:
+	if not attacker_base or not defender_base or not skill:
+		return {}
+
 	var attacker_node := battle_character_data.new()
 	attacker_node.name = "Attacker_" + attacker_base.name
 	add_child(attacker_node)
@@ -705,62 +745,99 @@ func _calculate_damage() -> void:
 	defender_node.new_data(defender_base, defender_lvl)
 
 	var atk_applied_effects: Array[status_effect_chance] = []
-	for st in status_effects:
-		if attacker_status_checks.has(st) and attacker_status_checks[st].button_pressed:
-			var sec := status_effect_chance.new()
-			sec.status = st
-			sec.chance = 1.0
-			atk_applied_effects.append(sec)
+	for st in atk_statuses:
+		var sec := status_effect_chance.new()
+		sec.status = st
+		sec.chance = 1.0
+		atk_applied_effects.append(sec)
 	attacker_node.apply_status_effects(atk_applied_effects)
 
 	var def_applied_effects: Array[status_effect_chance] = []
-	for st in status_effects:
-		if defender_status_checks.has(st) and defender_status_checks[st].button_pressed:
-			var sec := status_effect_chance.new()
-			sec.status = st
-			sec.chance = 1.0
-			def_applied_effects.append(sec)
+	for st in def_statuses:
+		var sec := status_effect_chance.new()
+		sec.status = st
+		sec.chance = 1.0
+		def_applied_effects.append(sec)
 	defender_node.apply_status_effects(def_applied_effects)
 
-	var pot_mods: Dictionary = attacker_node.get_element_potential_modifiers(selected_skill)
+	var pot_mods: Dictionary = attacker_node.get_element_potential_modifiers(skill)
 
 	var hit_chance: float = attacker_node.calculate_chance(attacker_node.dexterity_net, defender_node.agility_net, 0.95)
-	var hit_percentage_str: String = "%.1f%%" % (hit_chance * 100.0)
-	var hit_color: Color = Color.RED.lerp(Color.GREEN, hit_chance)
-	var hit_hex_color: String = hit_color.to_html(false)
 
 	# --- FIXED METHOD CHECK HERE ---
 	var attack_result: int = 0
-	if selected_skill.has_method("damage_formula"):
-		attack_result = selected_skill.damage_formula(attacker_node, defender_node)
-	elif selected_skill.has_method("process_damage"):
-		attack_result = selected_skill.process_damage(attacker_node, defender_node)
-	elif "power" in selected_skill:
-		attack_result = selected_skill.power
+	if skill.has_method("damage_formula"):
+		attack_result = int(skill.damage_formula(attacker_node, defender_node))
+	elif skill.has_method("process_damage"):
+		attack_result = int(skill.process_damage(attacker_node, defender_node))
+	elif "power" in skill:
+		attack_result = skill.power
 
-	var per_hit_dmg: int = attack_result
 	var lucky_bonus: float = GlobalVariables.lucky_damage_bonus if "lucky_damage_bonus" in GlobalVariables else 1.5
-	var per_hit_dmg_luc: int = int(float(per_hit_dmg) * lucky_bonus)
+	var per_hit_dmg_luc: int = int(float(attack_result) * lucky_bonus)
 
-	var hit_min: int = selected_skill.repeat_min if "repeat_min" in selected_skill else 1
-	var hit_max: int = selected_skill.repeat_max if "repeat_max" in selected_skill else 1
-	var total_min_dmg: int = per_hit_dmg * hit_min
-	var total_max_dmg: int = per_hit_dmg * hit_max
-	var total_min_dmg_luc: int = per_hit_dmg_luc * hit_min
-	var total_max_dmg_luc: int = per_hit_dmg_luc * hit_max
+	var hit_min: int = skill.repeat_min if "repeat_min" in skill else 1
+	var hit_max: int = skill.repeat_max if "repeat_max" in skill else 1
 
-	var sk_elem = selected_skill.skill_element if "skill_element" in selected_skill else (selected_skill.element if "element" in selected_skill else null)
-	var el_name : String= sk_elem.name if sk_elem else "None"
+	var sk_elem = skill.skill_element if "skill_element" in skill else (skill.element if "element" in skill else null)
 	var net_affinity := defender_node.get_elemental_affinity(sk_elem) if sk_elem and defender_node.has_method("get_elemental_affinity") else 1.0
+
+	var result := {
+		"attacker_name": attacker_base.name,
+		"attacker_level": attacker_lvl,
+		"defender_name": defender_base.name,
+		"defender_level": defender_lvl,
+		"skill": skill,
+		"element": sk_elem,
+		"hit_chance": hit_chance,
+		"per_hit": attack_result,
+		"per_hit_lucky": per_hit_dmg_luc,
+		"hit_min": hit_min,
+		"hit_max": hit_max,
+		"total_min": attack_result * hit_min,
+		"total_max": attack_result * hit_max,
+		"total_min_lucky": per_hit_dmg_luc * hit_min,
+		"total_max_lucky": per_hit_dmg_luc * hit_max,
+		"affinity": net_affinity,
+		"potential_mult": pot_mods["damage_multipler"] if pot_mods.has("damage_multipler") else 1.0,
+		"atk_health": attacker_node.health,
+		"atk_max_health": attacker_node.max_health,
+		"atk_str": attacker_node.strength_net,
+		"atk_vit": attacker_node.vitality_net,
+		"atk_mag": attacker_node.magic_pow_net,
+		"atk_dex": attacker_node.dexterity_net,
+		"atk_agi": attacker_node.agility_net,
+		"atk_luc": attacker_node.luck_net,
+		"def_health": defender_node.health,
+		"def_max_health": defender_node.max_health,
+		"def_str": defender_node.strength_net,
+		"def_vit": defender_node.vitality_net,
+		"def_mag": defender_node.magic_pow_net,
+		"def_dex": defender_node.dexterity_net,
+		"def_agi": defender_node.agility_net,
+		"def_luc": defender_node.luck_net,
+	}
+
+	attacker_node.queue_free()
+	defender_node.queue_free()
+	return result
+
+
+func _render_single_result(res: Dictionary) -> void:
+	var sk: rpg_skill = res["skill"]
+	var sk_elem = res["element"]
+	var hit_min: int = res["hit_min"]
+	var hit_max: int = res["hit_max"]
+	var el_name: String = sk_elem.name if sk_elem else "None"
 
 	# 1. Attacker Visual Card
 	var atk_lbl := atk_stats_label
 	if is_instance_valid(atk_lbl):
-		var atk_txt := "[b]Name:[/b] [color=cyan]%s[/color] (Lvl %d)\n" % [attacker_base.name, attacker_lvl]
-		atk_txt += "[b]HP:[/b] [color=green]%d / %d[/color]\n\n" % [attacker_node.health, attacker_node.max_health]
+		var atk_txt := "[b]Name:[/b] [color=cyan]%s[/color] (Lvl %d)\n" % [res["attacker_name"], res["attacker_level"]]
+		atk_txt += "[b]HP:[/b] [color=green]%d / %d[/color]\n\n" % [res["atk_health"], res["atk_max_health"]]
 		atk_txt += "[b]Net Stats:[/b]\n"
-		atk_txt += "• STR: %d  | VIT: %d  | MAG: %d\n" % [attacker_node.strength_net, attacker_node.vitality_net, attacker_node.magic_pow_net]
-		atk_txt += "• DEX: %d  | AGI: %d  | LUC: %d" % [attacker_node.dexterity_net, attacker_node.agility_net, attacker_node.luck_net]
+		atk_txt += "• STR: %d  | VIT: %d  | MAG: %d\n" % [res["atk_str"], res["atk_vit"], res["atk_mag"]]
+		atk_txt += "• DEX: %d  | AGI: %d  | LUC: %d" % [res["atk_dex"], res["atk_agi"], res["atk_luc"]]
 		atk_lbl.text = atk_txt
 
 	# 2. Skill & Combat Card
@@ -768,34 +845,321 @@ func _calculate_damage() -> void:
 	if is_instance_valid(sk_lbl):
 		var elem_color := _get_element_color(sk_elem)
 		var elem_hex := elem_color.to_html(false)
+		var hit_chance: float = res["hit_chance"]
+		var hit_hex_color: String = Color.RED.lerp(Color.GREEN, hit_chance).to_html(false)
 
-		var sk_txt := "[b]Skill:[/b] [color=#%s]%s[/color]\n" % [elem_hex, selected_skill.name]
-		sk_txt += "[b]Power:[/b] %d  |  [b]Hits:[/b] %d-%d\n" % [selected_skill.power, hit_min, hit_max]
+		var sk_txt := "[b]Skill:[/b] [color=#%s]%s[/color]\n" % [elem_hex, sk.name]
+		sk_txt += "[b]Power:[/b] %d  |  [b]Hits:[/b] %d-%d\n" % [sk.power, hit_min, hit_max]
 		sk_txt += "[b]Element:[/b] [color=#%s]%s[/color]\n" % [elem_hex, el_name]
-		sk_txt += "[b]Potential Mod:[/b] [color=cyan]x%.2f[/color]\n" % (pot_mods["damage_multipler"] if pot_mods.has("damage_multipler") else 1.0)
-		sk_txt += "[b]Accuracy:[/b] [color=#%s][b]%s[/b][/color]" % [hit_hex_color, hit_percentage_str]
+		sk_txt += "[b]Potential Mod:[/b] [color=cyan]x%.2f[/color]\n" % res["potential_mult"]
+		sk_txt += "[b]Accuracy:[/b] [color=#%s][b]%.1f%%[/b][/color]" % [hit_hex_color, hit_chance * 100.0]
 		sk_lbl.text = sk_txt
 
 	# 3. Defender Visual Card
 	var def_lbl := def_stats_label
 	if is_instance_valid(def_lbl):
-		var def_txt := "[b]Name:[/b] [color=orange]%s[/color] (Lvl %d)\n" % [defender_base.name, defender_lvl]
-		def_txt += "[b]HP:[/b] [color=green]%d / %d[/color]\n\n" % [defender_node.health, defender_node.max_health]
+		var def_txt := "[b]Name:[/b] [color=orange]%s[/color] (Lvl %d)\n" % [res["defender_name"], res["defender_level"]]
+		def_txt += "[b]HP:[/b] [color=green]%d / %d[/color]\n\n" % [res["def_health"], res["def_max_health"]]
 		def_txt += "[b]Net Stats & Resistance:[/b]\n"
-		def_txt += "• STR: %d  | VIT: %d  | MAG: %d\n" % [defender_node.strength_net, defender_node.vitality_net, defender_node.magic_pow_net]
-		def_txt += "• DEX: %d  | AGI: %d  | LUC: %d\n" % [defender_node.dexterity_net, defender_node.agility_net, defender_node.luck_net]
-		def_txt += "• %s Affinity: [color=yellow]x%.2f[/color]" % [el_name, net_affinity]
+		def_txt += "• STR: %d  | VIT: %d  | MAG: %d\n" % [res["def_str"], res["def_vit"], res["def_mag"]]
+		def_txt += "• DEX: %d  | AGI: %d  | LUC: %d\n" % [res["def_dex"], res["def_agi"], res["def_luc"]]
+		def_txt += "• %s Affinity: [color=yellow]x%.2f[/color]" % [el_name, res["affinity"]]
 		def_lbl.text = def_txt
 
 	# 4. Highlighted Damage Banner
+	var dmg_lbl := damage_label
 	if is_instance_valid(dmg_lbl):
 		if hit_min == hit_max:
-			dmg_lbl.text = "[center][font_size=20][b]TOTAL DAMAGE: [color=lime]%d HP[/color]   |   LUCKY CRIT: [color=gold]%d HP[/color][/b][/font_size][/center]" % [total_min_dmg, total_min_dmg_luc]
+			dmg_lbl.text = "[center][font_size=20][b]TOTAL DAMAGE: [color=lime]%d HP[/color]   |   LUCKY CRIT: [color=gold]%d HP[/color][/b][/font_size][/center]" % [res["total_min"], res["total_min_lucky"]]
 		else:
-			dmg_lbl.text = "[center][font_size=20][b]DAMAGE RANGE (%d-%d Hits): [color=lime]%d - %d HP[/color]   |   LUCKY RANGE: [color=gold]%d - %d HP[/color][/b][/font_size][/center]" % [hit_min, hit_max, total_min_dmg, total_max_dmg, total_min_dmg_luc, total_max_dmg_luc]
+			dmg_lbl.text = "[center][font_size=20][b]DAMAGE RANGE (%d-%d Hits): [color=lime]%d - %d HP[/color]   |   LUCKY RANGE: [color=gold]%d - %d HP[/color][/b][/font_size][/center]" % [hit_min, hit_max, res["total_min"], res["total_max"], res["total_min_lucky"], res["total_max_lucky"]]
 
-	attacker_node.queue_free()
-	defender_node.queue_free()
+
+# ---- Batch Testing: multiple test cases ----
+# The queue panel and results tabs are authored in battle_tester.tscn; here we
+# only look them up and wire the buttons up.
+func _setup_batch_test_ui() -> void:
+	if _batch_ui_ready:
+		return
+	_batch_ui_ready = true
+
+	queue_list = _find_node_by_name(self, "QueueList") as ItemList
+	batch_results_tree = _find_node_by_name(self, "BatchResultsTree") as Tree
+	batch_summary_label = _find_node_by_name(self, "BatchSummary") as Label
+	result_tabs = _find_node_by_name(self, "ResultTabs") as TabContainer
+
+	_connect_batch_button("AddCaseButton", _queue_current_setup)
+	_connect_batch_button("RunAllButton", _run_all_tests)
+	_connect_batch_button("ClearQueueButton", _clear_test_queue)
+	_connect_batch_button("RemoveSelectedButton", _remove_selected_queue_items)
+	_connect_batch_button("CopyCsvButton", _copy_results_csv)
+
+	if is_instance_valid(batch_results_tree):
+		_setup_results_tree_columns()
+	_refresh_queue_list()
+
+
+func _connect_batch_button(button_name: String, handler: Callable) -> void:
+	var button := _find_node_by_name(self, button_name) as Button
+	if is_instance_valid(button) and not button.pressed.is_connected(handler):
+		button.pressed.connect(handler)
+
+
+func _setup_results_tree_columns() -> void:
+	if not is_instance_valid(batch_results_tree):
+		return
+	var titles := ["Attacker", "Skill", "Defender", "Accuracy", "Damage", "Lucky", "Affinity"]
+	var widths := [170, 150, 170, 80, 150, 150, 90]
+	for i in range(titles.size()):
+		batch_results_tree.set_column_title(i, titles[i])
+		batch_results_tree.set_column_expand(i, true)
+		batch_results_tree.set_column_custom_minimum_width(i, widths[i])
+
+
+# Captures the current tester configuration as a queued test case.
+func _queue_current_setup() -> bool:
+	var atk_sel := attacker_select
+	var def_sel := defender_select
+	if not is_instance_valid(atk_sel) or not is_instance_valid(def_sel):
+		return false
+	if atk_sel.selected < 0 or def_sel.selected < 0:
+		_show_batch_summary("Select both an attacker and a defender before adding a test case.")
+		return false
+	if not selected_skill:
+		_show_batch_summary("Select an attacking skill before adding a test case.")
+		return false
+
+	var attacker_base: battle_character_base = atk_sel.get_item_metadata(atk_sel.selected)
+	var defender_base: battle_character_base = def_sel.get_item_metadata(def_sel.selected)
+	if not attacker_base or not defender_base:
+		_show_batch_summary("Invalid character selection.")
+		return false
+
+	var attacker_lvl := int(attacker_level_slider.value) if is_instance_valid(attacker_level_slider) else 1
+	var defender_lvl := int(defender_level_slider.value) if is_instance_valid(defender_level_slider) else 1
+
+	test_queue.append({
+		"attacker": attacker_base,
+		"attacker_level": attacker_lvl,
+		"defender": defender_base,
+		"defender_level": defender_lvl,
+		"skill": selected_skill,
+		"atk_statuses": _get_checked_statuses(attacker_status_checks),
+		"def_statuses": _get_checked_statuses(defender_status_checks),
+		"last_result_text": "",
+	})
+	_refresh_queue_list()
+	_show_batch_summary("Added test case %d — press ▶ Run All to evaluate it." % test_queue.size())
+	return true
+
+
+func _refresh_queue_list() -> void:
+	if not is_instance_valid(queue_list):
+		return
+	queue_list.clear()
+	for i in range(test_queue.size()):
+		var test_case: Dictionary = test_queue[i]
+		var line := "%d. %s (Lvl %d) ⚔ %s → %s (Lvl %d)" % [
+			i + 1,
+			test_case["attacker"].name,
+			test_case["attacker_level"],
+			test_case["skill"].name,
+			test_case["defender"].name,
+			test_case["defender_level"],
+		]
+		var last: String = test_case.get("last_result_text", "")
+		if last != "":
+			line += "   " + last
+		var idx := queue_list.add_item(line)
+		queue_list.set_item_tooltip(idx, line)
+
+
+func _remove_selected_queue_items() -> void:
+	if not is_instance_valid(queue_list):
+		return
+	var selected := queue_list.get_selected_items()
+	if selected.is_empty():
+		return
+	var removed := selected.size()
+	selected.sort()
+	for i in range(selected.size() - 1, -1, -1):
+		test_queue.remove_at(selected[i])
+	_refresh_queue_list()
+	_show_batch_summary("Removed %d test case%s." % [removed, "" if removed == 1 else "s"])
+
+
+func _clear_test_queue() -> void:
+	test_queue.clear()
+	_refresh_queue_list()
+	if is_instance_valid(batch_results_tree):
+		batch_results_tree.clear()
+	_show_batch_summary("No tests run yet — queue some test cases and press ▶ Run All.")
+
+
+func _show_batch_summary(text: String) -> void:
+	if is_instance_valid(batch_summary_label):
+		batch_summary_label.text = text
+
+
+# Runs every queued test case and fills the batch results table.
+func _run_all_tests() -> void:
+	if test_queue.is_empty():
+		# Convenience: with nothing queued, evaluate the current setup once.
+		if not _queue_current_setup():
+			return
+
+	var rows: Array[Dictionary] = []
+	for i in range(test_queue.size()):
+		var test_case: Dictionary = test_queue[i]
+		var result := _evaluate_case(
+			test_case["attacker"], test_case["attacker_level"],
+			test_case["defender"], test_case["defender_level"],
+			test_case["skill"], test_case["atk_statuses"], test_case["def_statuses"]
+		)
+		if result.is_empty():
+			test_case["last_result_text"] = "⚠ could not evaluate"
+			continue
+		result["label"] = _case_label(test_case, i)
+		rows.append(result)
+		test_case["last_result_text"] = "→ %s   |   acc %.0f%%   |   aff x%.2f" % [
+			_damage_text(result["total_min"], result["total_max"]),
+			result["hit_chance"] * 100.0,
+			result["affinity"],
+		]
+
+	_refresh_queue_list()
+	_fill_results_tree(rows)
+
+	if is_instance_valid(result_tabs) and result_tabs.get_tab_count() > 1:
+		result_tabs.current_tab = 1
+
+	if rows.is_empty():
+		_show_batch_summary("No test cases could be evaluated.")
+		return
+
+	var total_min := 0
+	var total_max := 0
+	var biggest_hit := 0
+	var biggest_label := ""
+	for r in rows:
+		total_min += r["total_min"]
+		total_max += r["total_max"]
+		if r["total_max"] > biggest_hit:
+			biggest_hit = r["total_max"]
+			biggest_label = r["label"]
+	_show_batch_summary("Ran %d test case%s — combined damage %s. Best single result: %s (%d HP)." % [
+		rows.size(),
+		"" if rows.size() == 1 else "s",
+		_damage_text(total_min, total_max),
+		biggest_label,
+		biggest_hit,
+	])
+
+
+func _case_label(test_case: Dictionary, index: int) -> String:
+	return "#%d %s (L%d) %s vs %s (L%d)" % [
+		index + 1,
+		test_case["attacker"].name,
+		test_case["attacker_level"],
+		test_case["skill"].name,
+		test_case["defender"].name,
+		test_case["defender_level"],
+	]
+
+
+func _damage_text(min_dmg: int, max_dmg: int) -> String:
+	if min_dmg == max_dmg:
+		return "%d HP" % min_dmg
+	return "%d - %d HP" % [min_dmg, max_dmg]
+
+
+func _affinity_color(affinity: float) -> Color:
+	if affinity >= 2.0:
+		return Color(0.4, 1.0, 0.4)
+	if affinity == 0.0:
+		return Color(0.6, 0.6, 0.6)
+	if affinity < 0.0:
+		return Color(1.0, 0.45, 0.45)
+	if affinity < 1.0:
+		return Color(1.0, 0.85, 0.4)
+	return Color(1.0, 1.0, 1.0)
+
+
+func _fill_results_tree(rows: Array[Dictionary]) -> void:
+	if not is_instance_valid(batch_results_tree):
+		return
+	batch_results_tree.clear()
+	var root := batch_results_tree.create_item()
+
+	for res in rows:
+		var item := batch_results_tree.create_item(root)
+
+		item.set_text(0, "%s (Lvl %d)" % [res["attacker_name"], res["attacker_level"]])
+		item.set_text(1, res["skill"].name)
+		item.set_text(2, "%s (Lvl %d)" % [res["defender_name"], res["defender_level"]])
+
+		var hit_chance: float = res["hit_chance"]
+		item.set_text(3, "%.1f%%" % (hit_chance * 100.0))
+		item.set_custom_color(3, Color.RED.lerp(Color.GREEN, hit_chance))
+
+		item.set_text(4, _damage_text(res["total_min"], res["total_max"]))
+		item.set_custom_color(4, Color(0.55, 1.0, 0.55))
+
+		item.set_text(5, _damage_text(res["total_min_lucky"], res["total_max_lucky"]))
+		item.set_custom_color(5, Color(1.0, 0.84, 0.0))
+
+		var affinity: float = res["affinity"]
+		item.set_text(6, "x%.2f" % affinity)
+		item.set_custom_color(6, _affinity_color(affinity))
+
+		item.set_custom_color(1, _get_element_color(res["element"]))
+
+		var def_hp := maxf(1.0, float(res["def_max_health"]))
+		var tooltip := "%s\nElement: %s\nPotential mod: x%.2f\nHits: %d-%d\nPer hit: %d (%d lucky)\nDefender HP: %d/%d\nDamage as %% of HP: %.1f%% - %.1f%%" % [
+			res["label"],
+			res["element"].name if res["element"] else "None",
+			res["potential_mult"],
+			res["hit_min"], res["hit_max"],
+			res["per_hit"], res["per_hit_lucky"],
+			res["def_health"], res["def_max_health"],
+			(float(res["total_min"]) / def_hp) * 100.0,
+			(float(res["total_max"]) / def_hp) * 100.0,
+		]
+		for c in range(batch_results_tree.columns):
+			item.set_tooltip_text(c, tooltip)
+
+
+func _copy_results_csv() -> void:
+	if not is_instance_valid(batch_results_tree):
+		return
+	var root := batch_results_tree.get_root()
+	if not root or root.get_child_count() == 0:
+		_show_batch_summary("Nothing to copy — run some tests first.")
+		return
+
+	if not DisplayServer.has_feature(DisplayServer.FEATURE_CLIPBOARD):
+		_show_batch_summary("This display server has no clipboard support.")
+		return
+
+	var lines := PackedStringArray()
+	var header := PackedStringArray()
+	for c in range(batch_results_tree.columns):
+		header.append(batch_results_tree.get_column_title(c))
+	lines.append(",".join(header))
+
+	for row_item in root.get_children():
+		var row := PackedStringArray()
+		for c in range(batch_results_tree.columns):
+			row.append("\"%s\"" % row_item.get_text(c).replace("\"", "\"\""))
+		lines.append(",".join(row))
+
+	DisplayServer.clipboard_set("\n".join(lines))
+	_show_batch_summary("Copied %d result row%s to the clipboard as CSV." % [
+		root.get_child_count(),
+		"" if root.get_child_count() == 1 else "s",
+	])
+
+
 func _find_resources_recursive(path: String) -> Array[String]:
 	var results: Array[String] = []
 	var dir := DirAccess.open(path)

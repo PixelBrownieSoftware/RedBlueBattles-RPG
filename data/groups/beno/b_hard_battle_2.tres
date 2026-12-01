@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_group_data" load_steps=18 format=3 uid="uid://dgvcce2f434u4"]
+[gd_resource type="Resource" script_class="battle_group_data" format=3 uid="uid://dgvcce2f434u4"]
 
 [ext_resource type="Script" uid="uid://wqq8mq5wj1xd" path="res://src/scripts/battle_group_member.gd" id="1_hahtb"]
 [ext_resource type="Resource" uid="uid://cgrs5l53n7sfw" path="res://data/characters/Enemies/skar.tres" id="2_3b2f5"]
@@ -21,8 +21,6 @@ character = ExtResource("2_3b2f5")
 skills = Array[ExtResource("4_k74x2")]([ExtResource("4_nd5eh"), ExtResource("5_dny87")])
 min_level = 9
 max_level = 13
-inclusion_flag_requirements = Array[ExtResource("3_376ah")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_3d5ag"]
 script = ExtResource("1_hahtb")
@@ -30,8 +28,6 @@ character = ExtResource("4_ikggi")
 skills = Array[ExtResource("4_k74x2")]([ExtResource("7_r42ei"), ExtResource("6_quf7e"), ExtResource("10_oayjn")])
 min_level = 9
 max_level = 13
-inclusion_flag_requirements = Array[ExtResource("3_376ah")]([])
-perma_death = false
 
 [sub_resource type="Resource" id="Resource_lfync"]
 script = ExtResource("1_hahtb")
@@ -39,10 +35,7 @@ character = ExtResource("4_3oqxi")
 skills = Array[ExtResource("4_k74x2")]([ExtResource("5_dny87"), ExtResource("11_k74x2")])
 min_level = 8
 max_level = 13
-inclusion_flag_requirements = Array[ExtResource("3_376ah")]([])
-perma_death = false
 
 [resource]
 script = ExtResource("5_5ny3l")
 opponents = Array[ExtResource("1_hahtb")]([SubResource("Resource_obwro"), SubResource("Resource_3d5ag"), SubResource("Resource_lfync")])
-rewards = Array[ExtResource("13_oayjn")]([])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://gfxvnfosvc0l"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://gfxvnfosvc0l"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_878jp"]
 [ext_resource type="Resource" uid="uid://c7rp1p26br7gk" path="res://data/status_effects/alert.tres" id="2_ij7l1"]
@@ -11,36 +11,19 @@
 [sub_resource type="Resource" id="Resource_klgnv"]
 script = ExtResource("1_878jp")
 status = ExtResource("2_ij7l1")
-chance = 1.0
 
 [sub_resource type="Resource" id="Resource_x6hpf"]
 script = ExtResource("4_ilqcn")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_2drpp"]
 script = ExtResource("6_8ruxm")
-strength = 1
-vitality = 1
-magic_pow = 1
 dexterity = 5
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_4jydn")
 name = "Dodge"
-learnable = true
-can_select_inactive = false
-power = 0
 stamina_cost = 3
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_2drpp")
 skill_scope = 3
-skill_element = ExtResource("5_1e3rt")
 skill_animation = Array[ExtResource("4_ilqcn")]([SubResource("Resource_x6hpf")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_ij7l1")]([])
 effects_to_add = Array[ExtResource("1_878jp")]([SubResource("Resource_klgnv")])

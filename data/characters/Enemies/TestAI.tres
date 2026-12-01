@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="battle_character_base" load_steps=15 format=3 uid="uid://dvbhcjiya6bjc"]
+[gd_resource type="Resource" script_class="battle_character_base" format=3 uid="uid://dvbhcjiya6bjc"]
 
 [ext_resource type="Script" uid="uid://bukaddx1o34t1" path="res://src/scripts/behaviour/battle_chara_behaviour.gd" id="1_h2ian"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_leed6"]
@@ -15,14 +15,6 @@
 
 [sub_resource type="Resource" id="Resource_p61m0"]
 script = ExtResource("6_wf6j4")
-health_min = 1
-health_max = 1
-strength = 0.5
-vitality = 0.5
-magic_pow = 0.5
-dexterity = 0.5
-agility = 0.5
-luck = 0.5
 
 [sub_resource type="Resource" id="Resource_hwtex"]
 script = ExtResource("7_skwlg")
@@ -38,19 +30,8 @@ script = ExtResource("4_xq5cf")
 name = "Test AI"
 health = 1000
 stamina = 10
-stamina_increase_levels = Array[int]([])
-base_exp_score = 50
-base_exp_to_NL = 50
-exp_req_multipler = 1.2
 stats = SubResource("Resource_hwtex")
 stat_increase = SubResource("Resource_p61m0")
 skills = Array[ExtResource("8_p61m0")]([ExtResource("8_mpyin"), ExtResource("11_7d27x"), ExtResource("11_hrlo5"), ExtResource("15_cgej1")])
 override_default_behaviours = true
-chara_behaviour = Array[ExtResource("1_h2ian")]([])
-chara_behaviour_n = Array[ExtResource("5_hwtex")]([])
-elemental_affinities = Array[ExtResource("2_leed6")]([])
-elemental_potential = Array[ExtResource("3_82grj")]([])
-character_colour = Color(1, 1, 1, 1)
 animation_player_loc = "sprite_redler"
-click_circle_radius = 20.0
-turns = 1

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://bfxysyy86s6n5"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://bfxysyy86s6n5"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_sm5n4"]
 [ext_resource type="Resource" uid="uid://ccpgmbb03eoy0" path="res://data/status_effects/energise.tres" id="2_ylr06"]
@@ -11,36 +11,20 @@
 [sub_resource type="Resource" id="Resource_71oqr"]
 script = ExtResource("1_sm5n4")
 status = ExtResource("2_ylr06")
-chance = 1.0
 
 [sub_resource type="Resource" id="Resource_g3or6"]
 script = ExtResource("4_n7jil")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_jmnqb"]
 script = ExtResource("6_imot0")
-strength = 1
-vitality = 1
 magic_pow = 6
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("4_g7bps")
 name = "Energy pulse"
-learnable = true
-can_select_inactive = false
-power = 0
 stamina_cost = 4
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_jmnqb")
 skill_scope = 0
 skill_element = ExtResource("6_f1wfh")
 skill_animation = Array[ExtResource("4_n7jil")]([SubResource("Resource_g3or6")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_ylr06")]([])
 effects_to_add = Array[ExtResource("1_sm5n4")]([SubResource("Resource_71oqr")])

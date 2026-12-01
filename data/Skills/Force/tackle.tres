@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=12 format=3 uid="uid://c23sjcxxaxmqd"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://c23sjcxxaxmqd"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_3ftvi"]
 [ext_resource type="Resource" uid="uid://brwcqw4l2qpkq" path="res://data/status_effects/down.tres" id="2_r255d"]
@@ -16,14 +16,10 @@ chance = 0.55
 [sub_resource type="Resource" id="Resource_5gpwh"]
 script = ExtResource("2_v4irn")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_60m24"]
 script = ExtResource("2_v4irn")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_tq2yn"]
 script = ExtResource("3_skvfi")
@@ -37,16 +33,9 @@ luck = 0
 [resource]
 script = ExtResource("4_r255d")
 name = "Tackle"
-learnable = true
-can_select_inactive = false
 power = 9
 stamina_cost = 4
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_tq2yn")
-skill_scope = 1
 skill_element = ExtResource("5_8ni2a")
 skill_animation = Array[ExtResource("2_v4irn")]([SubResource("Resource_5gpwh"), SubResource("Resource_60m24")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("3_1kp31")]([])
 effects_to_add = Array[ExtResource("1_3ftvi")]([SubResource("Resource_2k85m")])

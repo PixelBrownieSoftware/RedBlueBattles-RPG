@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="rpg_skill" load_steps=11 format=3 uid="uid://dkx6ro6wkvbk3"]
+[gd_resource type="Resource" script_class="rpg_skill" format=3 uid="uid://dkx6ro6wkvbk3"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_fcgvg"]
 [ext_resource type="Script" uid="uid://hyhgegw22euj" path="res://src/rpg_skill_animation.gd" id="2_1f6ac"]
@@ -10,43 +10,27 @@
 [sub_resource type="Resource" id="Resource_kn7s4"]
 script = ExtResource("2_1f6ac")
 skill_animation = 2
-time_amount = -1.0
 animation_name = "attack"
 
 [sub_resource type="Resource" id="Resource_17far"]
 script = ExtResource("2_1f6ac")
 skill_animation = 4
-time_amount = -1.0
 animation_name = "ice_fx"
 
 [sub_resource type="Resource" id="Resource_3tb30"]
 script = ExtResource("2_1f6ac")
-skill_animation = 0
-time_amount = -1.0
-animation_name = ""
 
 [sub_resource type="Resource" id="Resource_onbap"]
 script = ExtResource("4_qgdqv")
 strength = 3
 vitality = 2
 magic_pow = 5
-dexterity = 1
-agility = 1
-luck = 1
 
 [resource]
 script = ExtResource("3_mpcvs")
 name = "Icicle"
-learnable = true
-can_select_inactive = false
 power = 8
 stamina_cost = 5
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_onbap")
-skill_scope = 1
 skill_element = ExtResource("2_oiyug")
 skill_animation = Array[ExtResource("2_1f6ac")]([SubResource("Resource_kn7s4"), SubResource("Resource_17far"), SubResource("Resource_3tb30")])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_kfg0k")]([])
-effects_to_add = Array[ExtResource("1_fcgvg")]([])

@@ -345,92 +345,183 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="BottomResultPanel" type="PanelContainer" parent="MainVBox/MainVSplit"]
-custom_minimum_size = Vector2(0, 200)
+custom_minimum_size = Vector2(0, 240)
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="ResultVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel"]
+[node name="BottomHBox" type="HBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="CardsHBox" type="HBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox"]
+[node name="TestCasesPanel" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox"]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+
+[node name="CasesVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CasesHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox"]
+layout_mode = 2
+text = "🧪 Test Cases"
+horizontal_alignment = 1
+
+[node name="CasesButtons" type="HBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="AddCaseButton" type="Button" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox/CasesButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Queue the current attacker, skill, defender, levels and statuses as a new test case."
+text = "➕ Add Current"
+
+[node name="RunAllButton" type="Button" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox/CasesButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Run every queued test case and show the results."
+text = "▶ Run All"
+
+[node name="ClearQueueButton" type="Button" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox/CasesButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Remove every queued test case."
+text = "🧹"
+
+[node name="QueueList" type="ItemList" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+allow_reselect = true
+select_mode = 2
+
+[node name="RemoveSelectedButton" type="Button" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/TestCasesPanel/CasesVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "✖ Remove Selected"
+
+[node name="ResultTabs" type="TabContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+current_tab = 0
+
+[node name="Single Result" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs"]
+layout_mode = 2
+theme_override_constants/separation = 8
+metadata/_tab_index = 0
+
+[node name="CardsHBox" type="HBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result"]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 8
 
-[node name="AtkCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox"]
+[node name="AtkCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox"]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="AtkCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/AtkCard"]
+[node name="AtkCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/AtkCard"]
 layout_mode = 2
 
-[node name="AtkHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/AtkCard/AtkCardVBox"]
+[node name="AtkHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/AtkCard/AtkCardVBox"]
 layout_mode = 2
 text = "⚔ Attacker Stats"
 horizontal_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/AtkCard/AtkCardVBox"]
+[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/AtkCard/AtkCardVBox"]
 layout_mode = 2
 
-[node name="AtkStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/AtkCard/AtkCardVBox"]
+[node name="AtkStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/AtkCard/AtkCardVBox"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 bbcode_enabled = true
 text = "[center][color=gray]No Attacker Loaded[/color][/center]"
 
-[node name="SkillCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox"]
+[node name="SkillCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox"]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="SkillCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/SkillCard"]
+[node name="SkillCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/SkillCard"]
 layout_mode = 2
 
-[node name="SkillHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/SkillCard/SkillCardVBox"]
+[node name="SkillHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/SkillCard/SkillCardVBox"]
 layout_mode = 2
 text = "🔥 Skill & Combat Mods"
 horizontal_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/SkillCard/SkillCardVBox"]
+[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/SkillCard/SkillCardVBox"]
 layout_mode = 2
 
-[node name="SkillStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/SkillCard/SkillCardVBox"]
+[node name="SkillStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/SkillCard/SkillCardVBox"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 bbcode_enabled = true
 text = "[center][color=gray]No Skill Selected[/color][/center]"
 
-[node name="DefCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox"]
+[node name="DefCard" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox"]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="DefCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/DefCard"]
+[node name="DefCardVBox" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/DefCard"]
 layout_mode = 2
 
-[node name="DefHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/DefCard/DefCardVBox"]
+[node name="DefHeader" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/DefCard/DefCardVBox"]
 layout_mode = 2
 text = "🛡 Defender Stats"
 horizontal_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/DefCard/DefCardVBox"]
+[node name="HSeparator" type="HSeparator" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/DefCard/DefCardVBox"]
 layout_mode = 2
 
-[node name="DefStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/CardsHBox/DefCard/DefCardVBox"]
+[node name="DefStatsLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/CardsHBox/DefCard/DefCardVBox"]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 bbcode_enabled = true
 text = "[center][color=gray]No Defender Loaded[/color][/center]"
 
-[node name="DamageBanner" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox"]
+[node name="DamageBanner" type="PanelContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result"]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 
-[node name="DamageLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/ResultVBox/DamageBanner"]
+[node name="DamageLabel" type="RichTextLabel" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Single Result/DamageBanner"]
 unique_name_in_owner = true
 layout_mode = 2
 bbcode_enabled = true
 text = "[center][font_size=20][b]TOTAL DAMAGE: [color=gray]--[/color][/b][/font_size][/center]"
+
+[node name="Batch Results" type="VBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+metadata/_tab_index = 1
+
+[node name="BatchHeader" type="HBoxContainer" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Batch Results"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BatchSummary" type="Label" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Batch Results/BatchHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "No tests run yet — queue some test cases and press ▶ Run All."
+autowrap_mode = 3
+
+[node name="CopyCsvButton" type="Button" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Batch Results/BatchHeader"]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Copy the results table to the clipboard as CSV."
+text = "📋 Copy CSV"
+
+[node name="BatchResultsTree" type="Tree" parent="MainVBox/MainVSplit/BottomResultPanel/BottomHBox/ResultTabs/Batch Results"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 7
+column_titles_visible = true
+hide_root = true
+select_mode = 1

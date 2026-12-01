@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="skill_passive" load_steps=10 format=3 uid="uid://dflrlwtbfdfww"]
+[gd_resource type="Resource" script_class="skill_passive" format=3 uid="uid://dflrlwtbfdfww"]
 
 [ext_resource type="Script" uid="uid://cr1nl1nt51f6o" path="res://src/scripts/status_effects_chance.gd" id="1_ycjd3"]
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="2_wbfpo"]
@@ -28,20 +28,7 @@ luck = 0
 
 [resource]
 script = ExtResource("4_duqry")
-elemental_affinity_change = Array[ExtResource("3_qahoh")]([])
 stat_changes = SubResource("Resource_bihea")
 life_percentage = 0.15
 name = "Life boost"
-learnable = true
-can_select_inactive = false
-power = 0
-stamina_cost = 0
-repeat_min = 1
-repeat_max = 1
 stat_requirement = SubResource("Resource_wkndl")
-skill_scope = 1
-skill_element = ExtResource("5_wkndl")
-skill_animation = Array[ExtResource("4_bihea")]([])
-usable_by_anyone = false
-effects_to_remove = Array[ExtResource("2_wbfpo")]([])
-effects_to_add = Array[ExtResource("1_ycjd3")]([])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="status_damage" load_steps=7 format=3 uid="uid://dghopi63i45ug"]
+[gd_resource type="Resource" script_class="status_damage" format=3 uid="uid://dghopi63i45ug"]
 
 [ext_resource type="Script" uid="uid://db37ouov58pbh" path="res://src/scripts/status effects/status_effect.gd" id="1_3xijj"]
 [ext_resource type="Script" uid="uid://fntcp4nf1hrv" path="res://src/element_affinity.gd" id="2_xuf2t"]
@@ -20,11 +20,6 @@ script = ExtResource("3_0merp")
 damage = -5
 name = "Regenerate"
 turn_duration = 3
-effects_to_remove = Array[ExtResource("1_3xijj")]([])
-elemental_affinity_change = Array[ExtResource("2_xuf2t")]([])
 stat_changes = SubResource("Resource_cxkm3")
 icon = ExtResource("3_j578h")
-round_start = false
 after_action = true
-turn_start = false
-contribute_multipler = false
